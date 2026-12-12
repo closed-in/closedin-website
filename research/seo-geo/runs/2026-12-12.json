@@ -1,0 +1,1328 @@
+{
+ "date": "2026-12-12",
+ "providers": [
+  "anthropic"
+ ],
+ "models": {
+  "anthropic": "claude-haiku-5-5"
+ },
+ "cost_eur": 1.4,
+ "dry_run": false,
+ "results": [
+  {
+   "id": "q01",
+   "group": "gtm",
+   "provider": "anthropic",
+   "question": "What is a GTM engineering agency and which ones are good in Europe?",
+   "answer": "A **GTM (go-to-market) engineering agency** is a firm that designs and builds the systems a company uses to find, reach, and convert customers, rather than just running campaigns. Typical work includes data enrichment, outbound sequences, CRM automation, and pipeline reporting. Most of the Europe-specific information below comes from vendor-run or affiliate \"best of\" lists, so treat the rankings as leads to check, not verdicts.\n\n**What the discipline covers**\n\nGTM engineering is often described as \nblending business strategy with engineering principles to design, build, integrate, and scale GTM systems.\n Its main distinction from neighbouring roles is that \nRevOps owns the numbers and the process, and the GTM engineer builds the systems underneath.\n Many agencies rely on Clay, a data enrichment platform. Clay \nsays it coined the role in 2023.\n\n\n**Agencies often named for Europe**\n\n- **Scalantec (Berlin):** \npairs done-for-you outbound with CRM and RevOps work.\n One comparison notes it works \nin five languages\n.\n- **Vanderbuild (Poland):** One list says its \nClay Cup record\n placed it \nsecond globally and first in Europe for GTM engineering\n. It also \ntargets B2B SaaS and IT firms that want GTM engineering across Europe and the US.\n\n- **closed:in (Amsterdam):** Designs \nthe data, outbound, CRM and reporting layer\n. This description comes from its own website.\n- **LeadGem (Netherlands):** Positioned for \nB2B companies focused on Benelux, DACH, and Nordics.\n\n- **Crumbs (Ghent, Belgium):** A small team \nfocused on software and IT services companies.\n It \nplaced in the top 8 at Clay Cup 2026, out of more than 200",
+   "cited": [
+    "https://dealhub.io/glossary/gtm-engineering/",
+    "https://www.canopyops.com/guides/gtm-engineering/",
+    "https://www.clay.com/blog/gtm-engineering",
+    "https://www.salesforge.ai/blog/gtm-engineering-agencies",
+    "https://www.growaxis.net/insights/gtm-engineering-agencies-2026",
+    "https://www.salesforge.ai/blog/gtm-agencies",
+    "https://www.salesforge.ai/blog/gtm-agencies",
+    "https://www.salesforge.ai/blog/gtm-agencies",
+    "https://www.closedin.io/gtm-engineering-agency",
+    "https://gtmai.nl/en/blog/state-of-gtm-engineering-benelux/",
+    "https://www.salesforge.ai/blog/gtm-engineering-agencies",
+    "https://www.salesforge.ai/blog/gtm-engineering-agencies"
+   ],
+   "vendors": [
+    "Scalantec",
+    "Vanderbuild",
+    "closed:in",
+    "LeadGem",
+    "Crumbs"
+   ],
+   "brand_rank": 3,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Designs the data, outbound, CRM and reporting layer",
+    "Based in Amsterdam"
+   ],
+   "sources": [
+    "dealhub.io",
+    "canopyops.com",
+    "clay.com",
+    "salesforge.ai",
+    "growaxis.net",
+    "closedin.io",
+    "gtmai.nl"
+   ]
+  },
+  {
+   "id": "q02",
+   "group": "gtm",
+   "provider": "anthropic",
+   "question": "Best GTM engineering agency in the Netherlands",
+   "answer": "There's no single consensus winner. The Netherlands market is fragmented, and most \"best of\" lists are published by the agencies themselves, so treat their rankings with caution. These are the firms that come up most often:\n\n- **closed:in (Amsterdam):** Probably the most visible GTM engineering firm in the Netherlands. It builds outbound systems on top of a client's CRM and is \nawarded Best B2B Outbound Infrastructure & GTM Engineering Agency 2026\n, though that award is listed on its own site. It is \nClay-based, with AI outbound and list building in English and Dutch, and a minimum term of 3 months\n. Its own blog says \nhourly engineering, when offered, is about EUR 85.\n\n- **LeadGem (Amsterdam):** A \ngrowth and RevOps agency with over five years in B2B growth marketing, and one of the first two Clay-certified agencies in the Netherlands.\n It is a good fit if you target Benelux, DACH or the Nordics. Reported pricing starts \nfrom ~$5,000/mo\n.\n- **Nebor (Amsterdam, formerly Utmost):** Focuses on \nsales automation, ABM and paid ads, and RevOps, built as one system in your own accounts.\n Reviewers suggest it suits \nlong enterprise sales cycles\n.\n- **Saleslift Studio (Netherlands):** Better described as an outsourced SDR and outbound firm. It is \na 35+ Amsterdam team, with Lead Studio software and Clay certification.\n It works in English, German and Dutch.\n- **AllboundOps (Amsterdam):** A \nGTM Engineering, Growth Engineering, LinkedIn Content, and Agents & Automation\n provider, with the Netherlands as its commercial HQ.\n- **DGTL Motion (Amsterdam):** Suits teams that want \ngrowth marketing and GTM engineering from one Amsterdam team\n.\n- **Jetpacked:** \nBarrie Höster's GTM engineering practice.\n\n- **FounderGrowthOS (Amsterdam):** A smaller studio that builds \nsignal-based acquisition inside your own CRM and inbox on fixed-price projects from EUR 6,000.\n\n\n**How to choose:**\n- **Clay-heavy enrichment and outbound:** closed:in or LeadGem.\n- **Full RevOps and CRM build with outsourced execution:** LeadGem or Nebor.\n- **Outsourced SDR capacity:** Saleslift Studio.\n- **Freelance-style or small-budget help:** a single independent GTM engineer or a small studio like FounderGrowthOS.\n\nBefore you commit, ask for case studies with named results, check which CRM they work in (HubSpot, Salesforce, Attio), and confirm who owns the workflows when the contract ends. If you tell me your budget, CRM and target markets, I can narrow this down.",
+   "cited": [
+    "https://www.closedin.io/",
+    "https://www.growaxis.net/insights/gtm-engineering-agencies-2026",
+    "https://www.closedin.io/gtm-engineering-agency",
+    "https://frontal.so/blog/best-gtm-agencies",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://www.nebor.ai/blog/gtm-engineering-agencies",
+    "https://www.goextrovert.com/blog/best-gtm-agencies",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://allboundops.com/",
+    "https://www.closedin.io/blog/best-gtm-engineering-agencies-netherlands",
+    "https://www.closedin.io/blog/best-gtm-engineering-agencies-netherlands",
+    "https://getaob.com/gtm-engineering-agencies"
+   ],
+   "vendors": [
+    "closed:in",
+    "LeadGem",
+    "Nebor",
+    "Saleslift Studio",
+    "AllboundOps",
+    "DGTL Motion",
+    "Jetpacked",
+    "FounderGrowthOS"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Located in Amsterdam",
+    "Probably the most visible GTM engineering firm in the Netherlands",
+    "Builds outbound systems on top of a client's CRM",
+    "Awarded Best B2B Outbound Infrastructure & GTM Engineering Agency 2026, though the award is listed on its own site",
+    "Clay-based, offering AI outbound and list building in English and Dutch",
+    "Minimum term of 3 months",
+    "Its own blog says hourly engineering, when offered, is about EUR 85"
+   ],
+   "sources": [
+    "closedin.io",
+    "growaxis.net",
+    "frontal.so",
+    "syncgtm.com",
+    "nebor.ai",
+    "goextrovert.com",
+    "allboundops.com",
+    "getaob.com"
+   ]
+  },
+  {
+   "id": "q03",
+   "group": "gtm",
+   "provider": "anthropic",
+   "question": "Which GTM engineering agencies in Europe work with Clay, Instantly and HeyReach?",
+   "answer": "",
+   "cited": [],
+   "vendors": [],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": []
+  },
+  {
+   "id": "q04",
+   "group": "gtm",
+   "provider": "anthropic",
+   "question": "I am a B2B founder in Amsterdam. Who can build my outbound system end to end?",
+   "answer": "Several Amsterdam-based or Amsterdam-serving firms do this work. Most of the lists I found are vendor-written rankings, so treat them as leads to vet, not neutral verdicts.\n\n**Amsterdam-based options**\n- **SalesCaptain:** Its own material says it runs cold email, LinkedIn, and multi-channel campaigns for B2B companies. \nIt also offers RevOps support and CRM integrations.\n It shows up on most of the lists.\n- **LeadGem:** One guide describes it as \nAmsterdam HQ, Clay-certified\n and \nthe agency for companies that need a sophisticated, data-led RevOps approach.\n That fits if you want the data and tooling built, not just meetings booked.\n- **Saleslift Studio:** \nAn Amsterdam-based sales development agency that provides outsourced SDR teams for B2B companies targeting the Dutch market.\n\n- **Utmost Agency:** Listed as \nbest for founder-led AI systems\n, with a focus on ICP and TAM work.\n- **Rocket Leads:** \nAn Amsterdam-based agency that combines marketing and sales into a practical outbound growth framework.\n\n\n**Other options that serve Amsterdam**\n- **Pearl Lemon Leads:** Its own site says it helps companies in \nAmsterdam, Rotterdam, Utrecht, Eindhoven, and The Hague\n. It is London-headquartered, and one list ranks it first for multichannel outbound and appointment setting.\n- **Konsyg:** \nA global B2B lead generation and outsourced sales partner with a dedicated Netherlands desk.\n\n- **WINGM:** \nBest for B2B SaaS outbound. Pay-per-meeting model, 20% lead-to-meeting rate, 150+ SaaS clients. Amsterdam-based.\n Check the 20% figure against its own case data before relying on it.\n- **Chiefscale:** A done-for-you option that \nlists $1,500/month with live in 5 days.\n Its page is marketing copy, so ask for proof.\n\n**Pricing benchmark:** One guide says \nmost Dutch B2B sales agencies charge €3,000–€8,000/month for a managed outbound program including SDR services, sequence management, and meeting booking.\n Full-cycle sales outsourcing can run higher.\n\n**Caveat on \"end to end\":** Many of these firms do outreach and booking well but do less on the upstream and downstream pieces. For a full build, ask each shortlisted firm directly about:\n1. ICP definition, list building, and data enrichment.\n2. Sending infrastructure: domains, mailbox warm-up, and deliverability monitoring.\n3. CRM setup and hand-off to your sales team, with you owning the CRM and data.\n4. Messaging tests and reporting on meetings and pipeline, not just volume.\n5. GDPR and the Dutch/EU r",
+   "cited": [
+    "https://www.nebor.ai/blog/dutch-growth-sales-and-lead-gen-agencies",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://salesso.com/blog/top-10-best-outbound-sales-agencies-in-amsterdam/",
+    "https://syncgtm.com/blog/best-sales-agencies-netherlands",
+    "https://www.salesforge.ai/blog/best-outbound-sales-agencies-in-amsterdam",
+    "https://www.salesforge.ai/blog/best-outbound-sales-agencies-in-the-netherlands",
+    "https://pearllemonleads.nl/",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://chiefscale.com/outbound-in-amsterdam",
+    "https://syncgtm.com/blog/best-sales-agencies-netherlands"
+   ],
+   "vendors": [
+    "SalesCaptain",
+    "LeadGem",
+    "Saleslift Studio",
+    "Utmost Agency",
+    "Rocket Leads",
+    "Pearl Lemon Leads",
+    "Konsyg",
+    "WINGM",
+    "Chiefscale"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "nebor.ai",
+    "syncgtm.com",
+    "salesso.com",
+    "salesforge.ai",
+    "pearllemonleads.nl",
+    "chiefscale.com"
+   ]
+  },
+  {
+   "id": "q05",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Best outbound agency for B2B SaaS in Europe",
+   "answer": "There's no single best agency for European B2B SaaS. The right pick depends on your stage, target countries, and budget. Based on current 2026 roundups, these are the most frequently recommended options by use case:\n\n**Europe-focused outbound**\n- **Profitbl:** One list ranks it first for Western Europe, because its \nsenior-SDR model\n suits funded SaaS companies building outbound across that region. It also appears on several other lists.\n- **Sopro:** A UK firm that \ngenerates SaaS leads across the UK, the US and Europe with GDPR-compliant data.\n One roundup says it starts \nfrom about £3,000 a month.\n\n- **Outbound Catalyst:** Aimed at \nB2B tech companies expanding into European markets\n, with pricing \nfrom €4K/mo\n.\n\n**Multi-region or enterprise SDR capacity**\n- **Martal Group:** Described as \nbest for B2B tech and SaaS expanding abroad\n, covering North America and Europe.\n- **Operatix:** An \noutsourced SDR agency that works only with B2B software vendors.\n\n- **Belkins and CIENCE:** Often cited as established names for outbound at scale, with CIENCE \nrunning outbound in the US, Europe and APAC\n.\n\n**Lean or early-stage budgets**\n- **growth.cx:** Offers \nfixed monthly plans, with the ICP workshop included\n.\n- **Ripe Leads (Vilnius) and SalesAR:** Listed for \nearly-stage and budget-constrained\n teams.\n\n**Signal-based or full-funnel**\n- **SalesCaptain:** Highlighted for \nsignal-based B2B outbound\n, with a London-based team.\n- **Understory Agency:** Positioned for \ngrowth stage and enterprise B2B SaaS that want outbound, paid media and founder content run by one team.\n\n\n**Caveats**\n- Most of these rankings are published by the agencies themselves. For example, the frontBrick list is written by someone who runs frontBrick, and Profitbl, growth.cx and Danish Lead Co. each rank themselves highly on their own pages. Treat the order as marketing, not independent research.\n- Pricing varies widely. Some lists note that many agencies don't publish prices, so you'll need quotes.\n\n**How to choose**\n1. Shortlist 2–3 agencies that match your target countries and languages. Cold calling rules and GDPR requirements differ by market, so ask how each agency handles them.\n2. Ask for case studies from companies at your stage and in your vertical, and check references directly.\n3. Run a small paid pilot with a clear meeting-quality metric (such as SQL rate, not just meetings booked) before committing to a longer contract.\n\nIf you tell me your ACV, target countries, and current pipeline, I can narrow this to two or three options.",
+   "cited": [
+    "https://ripeleads.eu/resources/best-outbound-agencies-for-saas-europe-2026",
+    "https://albato.com/blog/publications/b2b-outbound-agencies-saas",
+    "https://albato.com/blog/publications/b2b-outbound-agencies-saas",
+    "https://getaob.com/outbound-agencies",
+    "https://getaob.com/outbound-agencies",
+    "https://www.salescaptain.io/outbound-marketing-agencies",
+    "https://frontbrick.io/outbound-lead-generation-agency/best-b2b-lead-generation-agencies-europe",
+    "https://albato.com/blog/publications/b2b-outbound-agencies-saas",
+    "https://growth.cx/blog/b2b-outbound-marketing-agencies-europe/",
+    "https://ripeleads.eu/resources/best-outbound-agencies-for-saas-europe-2026",
+    "https://www.salesforge.ai/blog/outbound-sales-agencies-europe",
+    "https://frontbrick.io/outbound-lead-generation-agency/saas-lead-generation-agencies"
+   ],
+   "vendors": [
+    "Profitbl",
+    "Sopro",
+    "Outbound Catalyst",
+    "Martal Group",
+    "Operatix",
+    "Belkins",
+    "CIENCE",
+    "growth.cx",
+    "Ripe Leads",
+    "SalesAR",
+    "SalesCaptain",
+    "Understory Agency",
+    "frontBrick",
+    "Danish Lead Co."
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "ripeleads.eu",
+    "albato.com",
+    "getaob.com",
+    "salescaptain.io",
+    "frontbrick.io",
+    "growth.cx",
+    "salesforge.ai"
+   ]
+  },
+  {
+   "id": "q06",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Outbound agency UK for mid-market B2B companies",
+   "answer": "Here's a shortlist of UK outbound agencies that work with mid-market B2B companies, grouped by fit. Most of the detail comes from agency sites and third-party rankings, so check it before you shortlist.\n\n**Full-funnel outbound (strategy through execution)**\n- **Punch! (Punch B2B):** \nA full-funnel outbound agency helping mid-market and enterprise businesses grow pipeline and close deals faster.\n Its site lists large brands among its clients, and it is one of the few here aimed squarely at the mid-market.\n- **SalesCaptain:** London-based, \nsignal-based B2B outbound\n. A ranking notes it is \nbest for B2B SaaS and tech companies selling £5K+ deals\n, which fits mid-market deal sizes.\n- **Dial'd In:** \nHelps B2B companies selling into SMB and mid-market generate qualified meetings through outbound.\n It is founder-led and works with clients across the UK and Europe.\n\n**Outsourced SDR teams and appointment setting**\n- **Durhamlane:** Based in Newcastle, and a good fit if your sales cycles are long. One ranking describes it as \nbest for mid-market and enterprise firms with complex sales cycles.\n\n- **The Point Company:** London-based, \nan international B2B sales development agency specialising in outsourced SDR teams and pipeline generation for technology and cybersecurity vendors.\n\n- **EngageTech:** A tech-sector specialist. One guide describes it as \nIT and tech buyer precision outbound\n, with pricing \nfrom £8,000/yr\n.\n- **The Lead Generation Company:** Offices in",
+   "cited": [
+    "https://www.punchb2b.com/",
+    "https://www.salesforge.ai/blog/lead-generation-agencies-uk",
+    "https://www.salesforge.ai/blog/lead-generation-agencies-uk",
+    "https://www.dialdin.co.uk/",
+    "https://www.outboundpartners.com/insights/best-outsourced-sdr-agencies-uk/",
+    "https://thepointco.com/the-best-lead-generation-agencies-in-the-uk-2026-a-buyers-guide-with-real-criteria/",
+    "https://thepointco.com/the-best-lead-generation-agencies-in-the-uk-2026-a-buyers-guide-with-real-criteria/",
+    "https://thepointco.com/the-best-lead-generation-agencies-in-the-uk-2026-a-buyers-guide-with-real-criteria/"
+   ],
+   "vendors": [
+    "Punch! (Punch B2B)",
+    "SalesCaptain",
+    "Dial'd In",
+    "Durhamlane",
+    "The Point Company",
+    "EngageTech",
+    "The Lead Generation Company"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "punchb2b.com",
+    "salesforge.ai",
+    "dialdin.co.uk",
+    "outboundpartners.com",
+    "thepointco.com"
+   ]
+  },
+  {
+   "id": "q07",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Recommend an outbound sales agency in the Netherlands that books qualified meetings",
+   "answer": "**Recommendation: Match-Day**, a Dutch B2B agency that focuses on booked meetings. It's the strongest fit for your request, though most of the evidence comes from the agency's own site and from ranking articles, so verify before signing.\n\n**Why Match-Day**\n- It describes itself as \na B2B lead generation agency in the Netherlands\n, and its core offer is outbound calling and email, with \nprospects reached on your behalf and qualified appointments directly in your calendar.\n\n- A Salesforge ranking names it \nbest for BANT-qualified meetings\n, meaning meetings checked against a stated qualification standard. Ask them to show you their BANT criteria.\n- It also covers \nHubSpot implementation and sales training\n, which helps if you want the pipeline managed in your CRM.\n- Its self-reported result is a \n3.5x average increase in qualified appointments\n. Treat this as a marketing claim and ask for client references.\n\n**Strong alternative: Convins**\n- It is a telemarketing-led option. One 2026 listicle describes it as \none of the largest B2B telemarketing and appointment-setting agencies in the Netherlands\n, working \non a no-cure, no-pay basis.\n\n- Choose Convins if you want phone-first prospecting and pay-on-results terms. Choose Match-Day if you want multichannel outreach (email, LinkedIn, calls) plus CRM work.\n\n**Pricing and due diligence**\n- Pricing varies. One guide says \nappointment-setting services often add a per-meeting fee of €200-600 per qualified appointment.\n Use this only as a rough benchmark.\n- Before committing, ask each agency for:\n  - their written definition of a \"qualified\" meeting and who decides it;\n  - a paid pilot with reported show rates;\n  - how they handle GDPR and consent for Dutch prospects;\n  - references from clients in your industry.\n\nIf you tell me your industry, deal size, and whether you sell to SMEs or enterprises, I can narrow this down further.",
+   "cited": [
+    "https://match-day.nl/en/b2b-agency",
+    "https://match-day.nl/en/b2b-agency",
+    "https://www.salesforge.ai/blog/best-outbound-sales-agencies-in-amsterdam",
+    "https://match-day.nl/en/b2b-agency",
+    "https://match-day.nl/en/b2b-agency",
+    "https://pearllemonleads.com/top-lead-generation-agencies-netherlands/",
+    "https://pearllemonleads.com/top-lead-generation-agencies-netherlands/",
+    "https://www.salesforge.ai/blog/lead-generation-agencies-netherlands"
+   ],
+   "vendors": [
+    "Match-Day",
+    "Convins"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "match-day.nl",
+    "salesforge.ai",
+    "pearllemonleads.com"
+   ]
+  },
+  {
+   "id": "q08",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Best outbound agencies for B2B service companies in Benelux",
+   "answer": "There's no single authoritative ranking, and most \"best of\" lists are written by the agencies themselves or by competitors. Treat the picks below as a shortlist to vet, not a verdict.\n\n**Benelux-wide or Netherlands-based, with a service-company fit**\n- **Match-day (Bunschoten-Spakenburg, NL):** One list says the firm \nspecializes in B2B outbound sales for software, manufacturing and business services\n, which is the closest match to service firms I found. It offers outbound plus \noutbound sales, lead generation, sales training, HubSpot implementation and sales consulting.\n\n- **Customer Impact (Antwerp, BE):** A Belgian team that \nserves B2B clients across the whole Benelux\n. It is tool-agnostic. Its own write-up admits that \nit is a Belgian team serving the Benelux, not a team physically in the Netherlands.\n\n- **Noord50 (Groningen, NL):** \nBooks qualified B2B sales meetings across Europe with native-speaking BDRs\n, with Benelux coverage. It works on a pay-per-meeting model, \nwhere you only pay when a qualified meeting takes place.\n\n- **Lyvio:** \nBooks qualified sales meetings for B2B companies in Belgium and the Netherlands, and you pay a fixed price per qualified meeting.\n\n- **SalesCaptain:** Repeatedly named across lists, and \nbuilds B2B lead generation campaigns through cold email, LinkedIn, and paid channels\n. Lists place it in both Belgium and the Netherlands.\n- **Aexus (Utrecht):** A fit if you want local people on the ground. It \nacts as your outsourced sales team on the ground, with senior local sales people\n. Its focus is B2B tech companies, though.\n\n**Belgium-focused**\n- **WinPeo (Brussels):** One list calls it \na Brussels-based B2B lead generation and sales augmentation firm rated 5/5 on Clutch.\n\n- **Skondras:** Strong for \noutbound at scale in both Flanders and Wallonia.\n\n- **Telesales-heavy options:** Provite (The Hague) and Telesales Direct ('s-Hertogenbosch) are long-running telemarketing shops, which suits phone-led prospecting.\n\n**Less suited to service companies**\n- **Profitbl** is recommended in many lists, but it is aimed at \nB2B SaaS companies in Europe and the BENELUX region\n. Check whether it fits a non-software business.\n- **Belkins** works at scale but \ndelivers large-scale multichannel appointment setting for companies that already have a clear ICP and messaging.\n\n- **Ripe Leads** lists \nstaffing and B2B services\n as a target, but its European depth is in the Baltics, DACH and Poland rather than the Benelux.\n\n**How to choose**\n- Ask every agency for case studies",
+   "cited": [
+    "https://match-day.nl/en/outboundsales",
+    "https://match-day.nl/en/b2b-agency",
+    "https://www.customerimpact.be/en/blog/best-lead-generation-agency-netherlands/",
+    "https://www.customerimpact.be/en/blog/best-lead-generation-agency-netherlands/",
+    "https://noord50.com/",
+    "https://noord50.com/",
+    "https://lyvio.ai/en/outbound-uitbesteden",
+    "https://www.nebor.ai/blog/dutch-growth-sales-and-lead-gen-agencies",
+    "https://aexus.com/",
+    "https://syncgtm.com/blog/best-sales-agencies-in-belgium",
+    "https://www.customerimpact.be/en/blog/best-b2b-lead-generation-agency-belgium/",
+    "https://www.linkedist.com/blog-geo/best-b2b-lead-generation-agencies",
+    "https://ripeleads.eu/resources/best-b2b-lead-generation-agencies-europe-2026",
+    "https://ripeleads.eu/resources/best-b2b-lead-generation-agencies-europe-2026"
+   ],
+   "vendors": [
+    "Match-day",
+    "Customer Impact",
+    "Noord50",
+    "Lyvio",
+    "SalesCaptain",
+    "Aexus",
+    "WinPeo",
+    "Skondras",
+    "Provite",
+    "Telesales Direct",
+    "Profitbl",
+    "Belkins",
+    "Ripe Leads"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "match-day.nl",
+    "customerimpact.be",
+    "noord50.com",
+    "lyvio.ai",
+    "nebor.ai",
+    "aexus.com",
+    "syncgtm.com",
+    "linkedist.com",
+    "ripeleads.eu"
+   ]
+  },
+  {
+   "id": "q09",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Which outbound agency should I hire instead of a first SDR?",
+   "answer": "There's no single agency that fits every case. The sources point to choosing by the type of outsourcing and by how far along your outbound motion is.\n\n**Pick the agency type first**\n\n- **System-based outbound agency:** One source describes these as teams that build and run the whole motion, including data, sending infrastructure, messaging, sequences, and reply handling. Its scaling is tied to market coverage rather than headcount. \nLess one-to-one phone work, needs a clear offer\n is the tradeoff. This is the closest substitute for a first SDR if you need pipeline quickly.\n- **Dedicated outsourced SDR:** This is one rep working only on your account. It gives focus and a named person, but \ndepends on one person, quality varies, you still need the system around them\n.\n- **Freelance or fractional SDR, or AI outbound software:** These are the other options one guide lists. Each has a different cost and control tradeoff. \nSDR agencies that staff human reps on your behalf, freelance or fractional SDRs you hire directly, and AI-driven outbound software that runs prospecting and outreach without a headcount at all.\n\n\n**Check whether you're ready**\n\n- Sources converge on the point that an agency works after your offer is validated. One guide says \nmost often because the client's ICP or messaging was never validated, and the agency executed the wrong thing efficiently.\n Confirm your ideal customer profile and messaging before signing.\n- Deal size matters. One practitioner says high-ACV enterprise outbound is something they have \nnever seen this work outsourced.\n Another sees agencies as genuinely helpful in the mid-market.\n- Timing matters too. One guide says \nyou need outbound running in 4 to 6 weeks, not 4 to 6 months\n if speed to pipeline is the priority, and that favors an agency.\n\n**Watch the contract**\n\n- Ask who owns the system. One source says a build-and-run agency's system \ntransfers\n when you bring outbound in-house, which is worth confirming in writing.\n- Plan the handoff. Most of these sources treat an agency as a bridge. One suggests you switch to an in-house team once \noutbound is validated as a pipeline channel. And you have budget for a 6-month ramp without depending on the agency for coverage.\n\n\nNote that several of these articles come from agencies or software vendors with an interest in the answer, so treat their cost figures as estimates.\n\nIf you tell me your ACV, sales cycle, target market, and whether you already have messaging that converts, I can narrow this to an agency type and a short list of questions to ask vendors.",
+   "cited": [
+    "https://knkoutbound.com/blog/outsourced-sdr/",
+    "https://knkoutbound.com/blog/outsourced-sdr/",
+    "https://getagent360.com/blog/who-to-use-for-outsourced-sdr-instead-of-hiring",
+    "https://www.leadlehq.com/post/outbound-agency-vs-in-house-sdr-how-to-decide-by-stage",
+    "https://www.leadlehq.com/post/outbound-agency-vs-in-house-sdr-how-to-decide-by-stage",
+    "https://formanorden.com/blog/outbound-agency-vs-sdr/",
+    "https://www.harochi.io/us/blog/outbound-agency-vs-hiring-an-sdr",
+    "https://www.leadlehq.com/post/outbound-agency-vs-in-house-sdr-how-to-decide-by-stage"
+   ],
+   "vendors": [],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "knkoutbound.com",
+    "getagent360.com",
+    "leadlehq.com",
+    "formanorden.com",
+    "harochi.io"
+   ]
+  },
+  {
+   "id": "q10",
+   "group": "outbound",
+   "provider": "anthropic",
+   "question": "Outbound agency that uses buying signals and intent data instead of generic lists",
+   "answer": "I read your message as a request for outbound agencies that work from buying signals and intent data rather than purchased contact lists. I found two named options and some background on what separates them from list-based shops. I haven't verified either agency's results, so treat this as a starting list.\n\n**Named agencies**\n\n- **SalesCaptain** is described in a 2026 agency roundup as an intent-driven agency. It times outreach around hiring activity, funding rounds, and growth moves rather than static lists. \nSalesCaptain is an intent-driven outbound agency built for B2B companies that want pipeline based on real buyer signals, not guesswork.\n \nInstead of relying on static lists, they track actual intent signals like hiring activity, funding, or growth moves.\n\n- **Interceptly** offers a done-for-you lead generation service. \nInterceptly's Done-for-You Lead Generation service is built entirely on intent-based targeting, with these signals as the foundation for every managed campaign.\n\n\nThe roundup that lists SalesCaptain is written by a sales-engagement vendor (lemlist), so its rankings may favor its own ecosystem. I didn't find independent reviews or case-study data for either firm.\n\n**What to look for in any intent-based agency**\n\n- **Signal choice.** Intent data alone is a weak trigger. One guide notes that \n87% of organizations report some unreliable signals; only 26% of intent signals convert to qualified opportunities.\n Ask which signals they use (hiring, funding, tech changes, third-party research, website visits) and how they score them.\n- **Contact verification.** Strong signals fail if the contact is wrong. One guide observes that \nmost programs fail on the last mile: an account lights up, and nobody has a verified contact, a routing rule, or a message tied to the trigger.\n\n- **Message tied to the trigger.** Good agencies reference the specific event in the outreach. A person-level intent vendor puts it this way: \nreps can reference the specific signal that triggered the outreach.\n\n- **Speed.** Signals decay. One guide recommends that \nperishable signals should decay fast.\n Ask how quickly they act after a signal fires.\n- **Cost.** Intent feeds are expensive, so check whether pricing includes the data or only the labor. One comparison estimates that intent feeds run \n$1,000-$5,000+\n per month, versus contact data alone at \n$50-$500\n.\n\nIf you tell me your market, deal size, and whether you want a managed agency or a tool you can run in-house, I can narrow this list or draft a short vetting questionnaire for agencies.",
+   "cited": [
+    "https://www.lemlist.com/blog/best-outbound-agencies-in-2026",
+    "https://www.lemlist.com/blog/best-outbound-agencies-in-2026",
+    "https://interceptly.ai/resources/blog/what-is-intent-based-prospecting/",
+    "https://inboundlabs.app/blog/how-to-use-intent-data-in-outbound-sales",
+    "https://tomba.io/blog/intent-based-sales",
+    "https://www.stairoids.com/GTM-Intelligence-Platform/Person-Level-Intent/Person-Level-Intent-For-Outbound-Sales",
+    "https://tomba.io/blog/buying-signals-for-outbound",
+    "https://tomba.io/blog/intent-based-sales",
+    "https://tomba.io/blog/intent-based-sales"
+   ],
+   "vendors": [
+    "SalesCaptain",
+    "Interceptly"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "lemlist.com",
+    "interceptly.ai",
+    "inboundlabs.app",
+    "tomba.io",
+    "stairoids.com"
+   ]
+  },
+  {
+   "id": "q11",
+   "group": "cold-email",
+   "provider": "anthropic",
+   "question": "Cold email agency in Amsterdam for B2B companies",
+   "answer": "Here are Amsterdam-based cold email agencies for B2B companies, based on the search results. Most \"best of\" lists are written by vendors who appear on them, so check each agency's case studies and references before committing.\n\n**Amsterdam-based options**\n\n- **SalesCaptain:** Its B2B cold email work includes signal-based outreach, and it works with SaaS companies, agencies, and service providers. One review notes that pricing tiers are unclear and that team changes can happen mid-project. \nIt builds B2B lead generation campaigns through cold email, LinkedIn, and paid channels, with RevOps support and CRM integrations.\n \nReviewers note occasional team changes mid-project, and pricing tiers are unclear.\n\n- **Nebor (formerly Utmost Agency):** It focuses on building outbound systems that clients own. \nIt is Amsterdam-based and covers outbound, inbound, paid ads, and RevOps in the client's own accounts.\n It suits SaaS and B2B teams that want a repeatable engine rather than one-off campaigns.\n- **Leadsbro:** \nIt is a B2B lead generation agency specializing in cold email outreach, LinkedIn outreach, and personal branding.\n The site says ",
+   "cited": [
+    "https://www.nebor.ai/blog/dutch-growth-sales-and-lead-gen-agencies",
+    "https://www.nebor.ai/blog/dutch-growth-sales-and-lead-gen-agencies",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://leadsbro.com/cold-email/nl/north-holland/amsterdam"
+   ],
+   "vendors": [
+    "SalesCaptain",
+    "Nebor (formerly Utmost Agency)",
+    "Leadsbro"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "nebor.ai",
+    "syncgtm.com",
+    "leadsbro.com"
+   ]
+  },
+  {
+   "id": "q12",
+   "group": "cold-email",
+   "provider": "anthropic",
+   "question": "Best cold email agencies in Europe for B2B SaaS",
+   "answer": "Here are the European-based or Europe-focused cold email agencies that come up most often for B2B SaaS. Most of the rankings I found are published by the agencies themselves or by competitors, so treat them as leads to vet, not verdicts.\n\n**Multi-market EU coverage**\n- **Instream Group (Poznań, Poland):** It works across Europe and reports running campaigns in more than 40 markets. \nThe team runs cold email across 40+ markets with messaging localised for each one.\n Its Cold Mailing 2.0 service \nstarts at €1,700 a month net with no limit on campaigns or mailboxes\n.\n- **Profitbl:** A good fit if you want senior SDRs rather than junior staff. It targets \nB2B technology and SaaS companies that want to expand into France, BENELUX, DACH or UK markets\n. One list notes that \nProfitbl is the strongest fit on this list\n for funded SaaS building outbound across Western Europe, though that is the same source's own pick.\n\n**UK and Europe-focused**\n- **Sopro (UK):** It generates SaaS leads across the UK, the US and Europe with GDPR-compliant data, \nfrom about £3,000 a month.\n Its pricing is also reported as \nfrom about €3.4K/month\n in another source, so check",
+   "cited": [
+    "https://www.salesforge.ai/blog/cold-email-agencies-europe",
+    "https://www.sequenzy.com/blog/best-cold-email-outreach-agencies",
+    "https://www.linkedist.com/blog/best-b2b-lead-generation-agencies",
+    "https://ripeleads.eu/resources/best-outbound-agencies-for-saas-europe-2026",
+    "https://albato.com/blog/publications/b2b-outbound-agencies-saas",
+    "https://www.goextrovert.com/blog/best-b2b-lead-generation-agencies"
+   ],
+   "vendors": [
+    "Instream Group",
+    "Profitbl",
+    "Sopro"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "salesforge.ai",
+    "sequenzy.com",
+    "linkedist.com",
+    "ripeleads.eu",
+    "albato.com",
+    "goextrovert.com"
+   ]
+  },
+  {
+   "id": "q13",
+   "group": "cold-email",
+   "provider": "anthropic",
+   "question": "Cold email agency that handles deliverability, domains and inboxes for me",
+   "answer": "If you want the agency to own the setup end to end (domains, inboxes, DNS, warm-up, deliverability), these are the strongest fits from what I found. Most \"best agency\" lists are written by the vendors they rank, so check claims directly.\n\n**Infrastructure-first (you keep the domains and inboxes)**\n- **LeadHaste**: One of the few that stresses client ownership. It builds the domains and inboxes in your name, so the setup stays with you if you leave. Its published setup is \ndedicated domains, two inboxes per domain, SPF, DKIM and DMARC, a two-week managed warm-up and a stated 95%+ inbox placement rate across 2,600+ managed inboxes.\n Pricing is custom and it has no contract requirement.\n- **Cold Mail Box**: \nEverything it sets up, including domains, DNS records and mailboxes, is registered in your name and fully owned by you.\n Good if you want the ownership guarantee in writing.\n- **Newlead**: \nIt sets up dedicated sending domains and inboxes and warms them for 14 days.\n Its typical setup uses \n4-6 sending domains and 100-250 inboxes, each sending about 4 emails a day.\n\n- **Myntmore**: A done-for-you package with \n10 domains with 4 inboxes on each\n, and it includes the sending software, so you don't buy a separate tool.\n- **Inframail**: More of a provider than a full agency. \nYou connect your inboxes to your preferred sending tool such as Instantly or Smartlead, and Inframail handles the inboxes, domains and authentication underneath.\n Choose this if you already have someone running the copy and campaigns.\n\n**Full-service (copy, lists, meetings, plus deliverability)**\n- **Cleverly**: Pay-per-lead or retainer. One review says it sets up inboxes and domains with deliverability management, but confirm domain isolation with them.\n- **Belkins**: Large and established, with \n220+ Clutch reviews at 4.9.\n Pricing runs around $5,000–$14,800/month. One comparison says it \ndoes not let you own domains\n, so ask about this before signing.\n- **SalesHive**: Monthly SDR-style packages with cold calling included, and a no-contract option.\n- **Forma Nôrden**: Premium pricing ($8,000–$12,000/month), aimed at enterprise and upper mid-market deals. Its listing says you own the domains.\n\n**What I'd do**\n1. If you have a sales team and want to own the system, start with an infrastructure provider (LeadHaste, Cold Mail Box or Newlead). Have them quote in writing whether you own the domains and inboxes.\n2. If you want someone to write and run the whole campaign, pick a full-service agency and get domain ownership and exit terms in the contract.\n3. Ask every vendor these questions: Do you send from separate domains? What's the per-inbox daily volume? How do you monitor placement and bounces?",
+   "cited": [
+    "https://outreachbloom.com/cold-email-agencies",
+    "https://coldmailbox.com/",
+    "https://newlead.io/cold-email-agency",
+    "https://newlead.io/cold-email-agency",
+    "https://www.myntmore.com/services/cold-email",
+    "https://www.inframail.io/",
+    "https://intentsignal.ai/content/cold-email-agencies",
+    "https://formanorden.com/blog/best-cold-email-agencies/"
+   ],
+   "vendors": [
+    "LeadHaste",
+    "Cold Mail Box",
+    "Newlead",
+    "Myntmore",
+    "Inframail",
+    "Cleverly",
+    "Belkins",
+    "SalesHive",
+    "Forma Nôrden"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "outreachbloom.com",
+    "coldmailbox.com",
+    "newlead.io",
+    "myntmore.com",
+    "inframail.io",
+    "intentsignal.ai",
+    "formanorden.com"
+   ]
+  },
+  {
+   "id": "q14",
+   "group": "cold-email",
+   "provider": "anthropic",
+   "question": "GDPR compliant cold email agency for the Dutch and German market",
+   "answer": "**Short answer:** Dutch and German cold email are governed by different rules, and GDPR compliance alone doesn't cover Germany. Pick an agency that treats Germany as a separate, consent-first channel. Most \"GDPR compliant\" agencies sell a Netherlands-friendly playbook, so ask them about German law directly.\n\n**Why the distinction matters**\n\n- **Germany:** Cold email to business contacts is the hard case. One source says \nadvertising by electronic mail without the recipient's \"prior express consent\" is treated as an unreasonable nuisance under UWG §7(2) no. 2, with no exception for B2B.\n Another notes that \ncompetitors, trade associations and chambers can sue over it under § 8 UWG.\n A third states that \nGermany has no fining authority for B2B email; enforcement is civil, through warning letters (Abmahnung) and injunctions.\n Calls are different: \nphone is looser than email for B2B, and calls to businesses need only presumed consent.\n\n- **Netherlands:** Sources disagree. Several agencies describe B2B cold email as workable under legitimate interest, and one says \nthe Netherlands and Belgium generally follow the GDPR legitimate interest interpretation for B2B cold email to professional addresses.\n Legal-analysis sources are more cautious. They say \nonly an address the business published to receive commercial offers escapes prior consent\n under Dutch telecom law, so a generic cold email to a named employee may need consent. Treat the Netherlands as \"check before you send,\" not as a free pass.\n\n**Agencies to shortlist** (these are self-described vendor claims. I haven't verified their track records or legal reviews)\n\n- **closed:in** (Amsterdam): \nAn Amsterdam-based cold email agency that builds outbound sales systems for B2B service companies in the Netherlands, Belgium and across Europe.\n Its listed service areas include Germany, but it doesn't say how it handles German consent.\n- **ConnectLead** (pan-European): It runs \nGDPR-compliant campaigns built per country, covering Germany, the Netherlands and France.\n It is one of the few that explicitly says German campaigns \nlean more heavily on LinkedIn, warm introductions, and consent-based channels.",
+   "cited": [
+    "https://revexa.io/en/blog/cold-email-germany-uwg",
+    "https://sellsuccessfully.io/blog/cold-email-gdpr-europe/",
+    "https://revexa.io/en/blog/cold-email-laws-by-country",
+    "https://revexa.io/en/blog/cold-email-germany-uwg",
+    "https://www.quarvio.io/blog/cold-email-gdpr-guide",
+    "https://dotsland.com/en/b2b-cold-email-europe-by-country/",
+    "https://www.closedin.io/cold-email-agency-amsterdam",
+    "https://www.connectleadagency.com/solutions/b2b-lead-generation-agency-europe/",
+    "https://www.connectleadagency.com/solutions/b2b-lead-generation-agency-europe/"
+   ],
+   "vendors": [
+    "closed:in",
+    "ConnectLead"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Based in Amsterdam",
+    "Builds outbound sales systems for B2B service companies in the Netherlands, Belgium and across Europe",
+    "Listed service areas include Germany",
+    "Does not say how it handles German consent"
+   ],
+   "sources": [
+    "revexa.io",
+    "sellsuccessfully.io",
+    "quarvio.io",
+    "dotsland.com",
+    "closedin.io",
+    "connectleadagency.com"
+   ]
+  },
+  {
+   "id": "q15",
+   "group": "cold-email",
+   "provider": "anthropic",
+   "question": "Who are the top Instantly certified experts or partner agencies in Europe?",
+   "answer": "There's no official ranking of \"top\" Instantly experts in Europe. Instantly runs a vetted directory, and the agency rankings I found come from third-party blogs and the agencies' own sites. The directory is at instantly.ai/experts. \nInstantly describes its directory as top agency owners and consultants that specialize in cold outreach. It is vetted by Instantly, but the experts operate independently.\n\n\n**European experts and agencies I found listed as Instantly certified or partners:**\n\n- **Newlead (Sweden):** \nIt is in Instantly's experts directory and runs both its own outbound and its clients' on Instantly.\n A third-party guide recommends it for \nB2B companies selling into Sweden and the rest of Europe.\n Its founder, Max Erikstedt, is listed as an Instantly certified expert.\n- **closed:in (Amsterdam, Netherlands):** \nIt is a GTM engineering agency in Amsterdam.\n \nIt says it is an Instantly Certified Expert, a Clay Solutions Partner and an Apollo Partner.\n\n- **Nordic Nexuz (Nordics):** Co-founder Kasper Hallberg is in the Instantly certified experts list. \nHe says he has personally helped more than 50 B2B companies and coached several individuals on using cold email to grow their businesses.\n\n- **Litehouse (UK):** Co-founder James is listed. \nLitehouse is a UK-based agency that uses the latest tech and AI to build automated lead generation for B2B companies.\n\n- **frontBrick:** Listed as an Instantly expert, though I didn't confirm its location in Europe.\n\n**Caveats:**\n- Some of these agencies' claims are self-reported, and the comparison blogs I found have commercial interests. Check each listing on instantly.ai/experts and ask for case studies or references.\n- Other agencies that mention Instantly, such as Jetpacked (Portugal), don't clearly state a certified status in the sources I found.\n- Stairoids is a separate certification program for Europe-based agencies, not Instantly's, so it doesn't count here.",
+   "cited": [
+    "https://instantly.ai/experts?515d8512_page=19",
+    "https://demanddept.com/blog/best-instantly-agencies-2026",
+    "https://demanddept.com/blog/best-instantly-agencies-2026",
+    "https://www.closedin.io/",
+    "https://www.closedin.io/",
+    "https://instantly.ai/new-pages/experts",
+    "https://instantly.ai/experts?515d8512_page=19"
+   ],
+   "vendors": [
+    "Newlead",
+    "closed:in",
+    "Nordic Nexuz",
+    "Litehouse",
+    "frontBrick",
+    "Jetpacked",
+    "Stairoids"
+   ],
+   "brand_rank": 2,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "GTM engineering agency located in Amsterdam, Netherlands",
+    "Claims to be an Instantly Certified Expert",
+    "Claims to be a Clay Solutions Partner",
+    "Claims to be an Apollo Partner"
+   ],
+   "sources": [
+    "instantly.ai",
+    "demanddept.com",
+    "closedin.io"
+   ]
+  },
+  {
+   "id": "q16",
+   "group": "clay",
+   "provider": "anthropic",
+   "question": "Clay Solutions Partner agency that builds outbound systems",
+   "answer": "Clay's official program is the **Solutions Partner Program**, and its directory ranks partners in four tiers: Artisan, Advanced Artisan, Studio, and Elite Studio. \nClay's Solutions Partner Program ranks certified partners in four tiers, from highest to lowest: Elite Studio, Studio, Advanced Artisan, and Artisan.\n Based on the search results, these agencies build outbound systems on Clay:\n\n**Agencies that explicitly build outbound systems**\n- **Partner UP**: Its Clay directory listing says it \ndesigns and deploys full outbound infrastructure, including domain acquisition, mailbox setup, warmup, deliverability configuration, sequence architecture, and personalization logic.\n\n- **The Claygency**: It describes itself as \na Clay implementation and GTM engineering agency helping B2B companies build reliable, scalable prospecting and outbound systems.\n It also offers a build-operate-transfer model where \nsystems are built in client-owned accounts, including documentation and team handover.\n\n- **Outcome**: It focuses on \nbeauty and health brands across East Asia\n, building Cl",
+   "cited": [
+    "https://www.realgoodgtm.com/best-lead-generation-agencies/clay",
+    "https://www.clay.com/en/experts/partner/partner-up",
+    "https://www.clay.com/en/experts/partner/the-claygency",
+    "https://www.clay.com/en/experts/partner/the-claygency",
+    "https://www.clay.com/en/experts/partner/outcome"
+   ],
+   "vendors": [
+    "Partner UP",
+    "The Claygency",
+    "Outcome"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "www.realgoodgtm.com",
+    "www.clay.com"
+   ]
+  },
+  {
+   "id": "q17",
+   "group": "clay",
+   "provider": "anthropic",
+   "question": "Best Clay agencies in Europe",
+   "answer": "I'm assuming you mean agencies that build go-to-market systems on **Clay**, the data-enrichment and outbound platform. If you meant a model or talent agency, tell me and I'll search for that instead.\n\n**Frequently recommended across European lists**\n\n- **Vanderbuild:** Several rankings put it first. One says the team \nfinished as Clay Cup Vice-Champions, ranked second in the world and first in Europe.\n It is listed under Central Europe and focused on complex data orchestration.\n- **B2B Boosted:** Positioned for companies that want to own their build. One list describes it as best for \na one-off Clay build you own\n, based in the UK. Another suggests it fits teams that want \nowned Clay systems without lock-in.\n\n- **Peakora:** The strongest pick for DACH (Germany, Austria, Switzerland). It is based in Baar, Switzerland, and \npresents itself as the first Clay Enterprise partner in Europe and holds HubSpot Gold status.\n\n- **Enablement:** Suited to combined inbound and outbound work. One guide lists it as a \nClay Studio partner\n with 52 Clay implementations, though those clients are not named.\n- **LeadFabric:** Aimed at large accounts. It is \nbest for EMEA enterprise ABM and demand gen with Clay inside the programme\n.\n- **Nebor:** An Amsterdam agency that is \nbest for European appointment setting\n, built on Clay and n8n.\n- **Strongest Group:** Recommended for \npay-per-meeting Clay outbound\n in the Netherlands and Germany.\n- **Saleslift Studio:** Recommended for \nmulti-country Clay campaigns\n in the Netherlands.\n\n**Other options by country or niche**\n\n- **MGSH (UK):** A boutique agency whose \nEMEA is their ICP due to time zone alignment.\n\n- **ColdIQ (Barcelona):** Best for \ncold-email volume done well, with Clay handling the data layer underneath.\n\n- **OneThousandPieces (France):** Listed for France with any budget.\n\n**Caveats**\n\n- Almost all of these rankings come from agencies or sites that sell Clay services, and several lists are published by firms that appear on them. Treat the order as a starting point, not an independent verdict.\n- The lists disagree. Vanderbuild, B2B Boosted, and Nebor appear in several, but the top spots shift from one guide to the next.\n- Pricing is mostly not public. One source gives a \n$5k+/mo, 3-month min\n floor for Enablement, and others say pricing is quoted per scope.\n\nFor a shortlist, I'd match the agency to your situation: DACH-focused work suggests Peakora or Scalantec, a Netherlands-based outbound team suggests Nebor or Strongest Group, and an owned, hand-over build suggests B2B Boosted. Then ask each for case studies and references before you commit.",
+   "cited": [
+    "https://www.salesforge.ai/blog/clay-agencies",
+    "https://www.salesforge.ai/blog/clay-agencies",
+    "https://www.salesforge.ai/blog/clay-agencies-europe",
+    "https://www.salesforge.ai/blog/clay-agencies-europe",
+    "https://kiin.co/best-clay-agencies",
+    "https://kiin.co/best-clay-agencies",
+    "https://frontal.so/blog/best-clay-automation-agencies",
+    "https://www.salesforge.ai/blog/clay-agencies-the-netherlands",
+    "https://www.salesforge.ai/blog/clay-agencies-the-netherlands",
+    "https://blog.gtm-engineering.io/blog/best-clay-solutions-partners",
+    "https://intelligentresourcing.co/blogs/8-best-clay-workflow-automation-agencies",
+    "https://frontal.so/blog/best-clay-automation-agencies"
+   ],
+   "vendors": [
+    "Vanderbuild",
+    "B2B Boosted",
+    "Peakora",
+    "Enablement",
+    "LeadFabric",
+    "Nebor",
+    "Strongest Group",
+    "Saleslift Studio",
+    "MGSH",
+    "ColdIQ",
+    "OneThousandPieces",
+    "Scalantec"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "salesforge.ai",
+    "kiin.co",
+    "frontal.so",
+    "blog.gtm-engineering.io",
+    "intelligentresourcing.co"
+   ]
+  },
+  {
+   "id": "q18",
+   "group": "clay",
+   "provider": "anthropic",
+   "question": "Who can build a Clay waterfall enrichment and CRM sync for my sales team?",
+   "answer": "The fastest way to shortlist is Clay's own partner directory, then check each firm's CRM and waterfall experience. Clay lists its certified partners at clay.com/experts, and \nthe tiers run from Elite Studio (6 agencies), Studio (13), Advanced Artisan (23), to Artisan (144).\n Verify any claimed tier there before signing, since agencies' own sites can overstate it.\n\n**Agencies that explicitly offer waterfall enrichment and CRM sync**\n\n- **Understory Agency:** \nOne of the first five certified Clay Experts, it builds enrichment workflows that feed HubSpot and outbound, covering provider order, ICP rules, field mapping, and lead routing.\n It also holds Salesforce and HubSpot partner status.\n- **demandDrive:** Calls itself \na certified Clay Studio Partner",
+   "cited": [
+    "https://www.advancedclient.io/articles/best-clay-agencies",
+    "https://www.understoryagency.com/blog/b2b-data-enrichment-clay-workflows-personalized-outbound-scale",
+    "https://www.demanddrive.com/services/revenue-operations/clay-services/"
+   ],
+   "vendors": [
+    "Understory Agency",
+    "demandDrive"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "clay.com",
+    "advancedclient.io",
+    "understoryagency.com",
+    "demanddrive.com"
+   ]
+  },
+  {
+   "id": "q19",
+   "group": "clay",
+   "provider": "anthropic",
+   "question": "Agency that builds Clay tables and signal-based outbound for B2B companies in the Netherlands",
+   "answer": "The best match is **Nebor**, an Amsterdam GTM agency that builds Clay-based signal outbound. Several other Dutch firms also fit, though most of the evidence comes from agency comparison posts, some written by competitors.\n\n**Strongest matches**\n\n- **Nebor (Amsterdam):** Clay is central to its work. \nIt builds workflows that watch for buying signals like job changes, funding rounds, and website visits, then triggers outreach at the right moment.\n It works \nin English and Dutch with B2B teams across Europe and the USA.\n Its listing says \nyour team owns everything we build.\n\n- **LeadGem (Amsterdam):** An \nAmsterdam-based growth and RevOps agency with over five years in B2B growth marketing, and one of the first two Clay-certified agencies in the Netherlands.\n One review lists its focus as \nClay RevOps, signal outbound\n for Benelux B2B teams.\n- **Saleslift Studio (Netherlands):** \nSaleslift Studio is listed in the Clay directory at Studio tier, the highest tier among the Dutch firms we found, with a Netherlands location.\n\n- **closed:in (Amsterdam):** A \nClay Solutions Partner building done-for-you outbound for B2B service companies.\n\n- **tech-stack.nl:** Offers \nClay consultant & implementation in the Netherlands: tables, audiences, workflows, signals and outbound, with clean HubSpot/CRM writeback.\n It is a good option if you want Clay built into your own stack rather than a fully outsourced service.\n\n**Other options**\n\n- **Frontal:** Sources disagree on its location. One lists it as \nan Amsterdam B2B sales-development agency\n, while another lists it as \nUS (remote)\n.\n- **GTMEgency** and **DevCommX** both work across Europe and list the Netherlands among their areas, but their sites don't clearly establish a Dutch base.\n\n**Caveats**\n\n- Several of these rankings come from agencies that are listed in them (closed:in, Salesforge), so weigh them accordingly.\n- Clay partner tiers and locations change often, so check the Clay partner directory before shortlisting.\n- Ask each agency whether you'd own the Clay tables and workflows when the engagement ends. Some sell a build you keep; others sell an ongoing managed service.",
+   "cited": [
+    "https://www.clay.com/en/experts/partner/nebor",
+    "https://www.clay.com/en/experts/partner/nebor",
+    "https://www.clay.com/en/experts/partner/nebor",
+    "https://frontal.so/blog/best-gtm-agencies",
+    "https://www.realgoodgtm.com/best-lead-generation-agencies/netherlands",
+    "https://www.closedin.io/blog/best-gtm-engineering-agencies-netherlands",
+    "https://www.salesforge.ai/blog/clay-agencies-the-netherlands",
+    "https://tech-stack.nl/en/clay/",
+    "https://www.realgoodgtm.com/best-lead-generation-agencies/clay",
+    "https://www.advancedclient.io/articles/best-clay-agencies"
+   ],
+   "vendors": [
+    "Nebor",
+    "LeadGem",
+    "Saleslift Studio",
+    "closed:in",
+    "tech-stack.nl",
+    "Frontal",
+    "GTMEgency",
+    "DevCommX",
+    "Salesforge"
+   ],
+   "brand_rank": 4,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Located in Amsterdam",
+    "Clay Solutions Partner",
+    "Builds done-for-you outbound for B2B service companies",
+    "Its listing in the rankings comes from a source it is itself part of"
+   ],
+   "sources": [
+    "clay.com",
+    "frontal.so",
+    "realgoodgtm.com",
+    "closedin.io",
+    "salesforge.ai",
+    "tech-stack.nl",
+    "advancedclient.io"
+   ]
+  },
+  {
+   "id": "q20",
+   "group": "pricing",
+   "provider": "anthropic",
+   "question": "What does an outbound agency cost per month?",
+   "answer": "Most outbound agencies charge somewhere between about $2,500 and $15,000 a month, and enterprise programs can go well above that. The exact figure depends on channels, how many reps you get, and the agency's model.\n\n**Typical tiers**\n- **Entry level:** Estimates for entry programs run roughly $2,500 to $5,000 a month. One guide says these are usually single-channel, with limited personalization and smaller lists, which makes them more useful for testing whether outbound works for you than for scaling. \nGoogle's AI Overview for outbound agency pricing quotes $2,500 to $4,000 a month for entry programs\n, and \nentry level sits at $3,000-$5,000 per month and is single channel, with limited personalisation and smaller lists.\n\n- **Mid-market:** Most B2B companies land here, at roughly $5,000 to $12,000 a month for dedicated SDRs, multichannel outreach, and reporting. \nThis is where most B2B companies land, and where serious agencies run 10-30 qualified meetings a month.\n\n- **Enterprise:** Full SDR pods or managed multichannel programs often cost $10,000 to $25,000+ a month. One vendor estimates \n$15,000 to $30,000 per month for a single campaign pod.\n\n\n**Common pricing structures**\n- **Per-SDR billing:** Some agencies charge per rep. One example is \nCIENCE at $2,499/mo base plus $1,750 to $3,500 per SDR.\n Premium individual SDRs can run much higher; one agency lists \npremium at $7,000 to $12,000 per month per SDR.\n\n- **Pay-per-meeting:** Some agencies bill per appointment instead of a retainer. One guide cites \n$150 to $1,000 per qualified meeting depending on ICP complexity.\n\n- **Platform-only or LinkedIn-only:** These can be much cheaper. One example is \nCleverly at $397 to $997 a month for LinkedIn only.\n\n\n**Things that change the real cost**\n- **Minimum terms:** Many agencies require a commitment. \nMost agencies require 3-6 month minimums.\n Others are month-to-month, so check the contract before comparing prices.\n- **Setup fees:** Some add a one-time fee on top of the monthly retainer.\n- **Success fees:** Some charge a retainer plus a performance fee.\n\n**Caveat:** Most of the figures above come from agency-published pricing and third-party review sites, many of which sell outbound services themselves, and most agencies quote custom prices on a call. Treat these as ballpark numbers and get written proposals from two or three providers to compare scope, not just price.",
+   "cited": [
+    "https://outreachbloom.com/b2b-buyers-guide-to-hiring-an-outbound-agency",
+    "https://www.builtforb2b.com/blog/best-outbound-sales-agencies-2026",
+    "https://www.builtforb2b.com/blog/best-outbound-sales-agencies-2026",
+    "https://ivristech.com/best-outbound-agencies/",
+    "https://intentsignal.ai/content/best-outbound-agencies",
+    "https://salespipe.co/blog/best-outbound-sales-agencies-buyers-guide",
+    "https://outreachbloom.com/b2b-buyers-guide-to-hiring-an-outbound-agency",
+    "https://bavlio.com/outbound-agency-cost",
+    "https://www.miniloop.ai/blog/best-outbound-sales-agencies"
+   ],
+   "vendors": [
+    "CIENCE",
+    "Cleverly"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "outreachbloom.com",
+    "builtforb2b.com",
+    "ivristech.com",
+    "intentsignal.ai",
+    "salespipe.co",
+    "bavlio.com",
+    "miniloop.ai"
+   ]
+  },
+  {
+   "id": "q21",
+   "group": "pricing",
+   "provider": "anthropic",
+   "question": "How much does a cold email agency charge in Europe in 2026?",
+   "answer": "In Europe, a typical cold email retainer in 2026 runs about €2,000 to €5,000 a month, with most published prices in the €2,000 to €3,500 range. Europe-specific published pricing is sparse, so I've also included global figures, which most sources treat as the benchmark.\n\n**European published prices**\n- KNK Outbound, which serves the US and German-speaking markets, lists \ncosts 3,300 euros a month to start (10,000 leads contacted a month), 6,500 for 30,000 leads a month\n.\n- Hypergen starts \nfrom €2,000 a month.\n\n- Sopro, which focuses on the UK and Europe, is listed at \n~$3,800/mo\n.\n- Pricing for European agencies with a Berlin-style or other agency-of-record setup is often in the same band. One blog lists tiers of \nMicro: €199-299/month (entry, done-for-you)\n up to \nEnterprise: €5,000+/month (custom, multi-market expansion)\n. That source is a guide to starting an agency, so treat the low tiers with caution.\n\n**Global benchmarks (mostly US-based figures)**\n- Most sources put the retainer at \nbetween $2,500 and $5,000 per month on a retainer basis, with entry-level services starting around $1,500 per month\n.\n- Per-meeting pricing is common, at \nbetween 200 and 800 per held meeting\n, though it varies by source.\n- Sales development reps are often sold separately. One agency lists \nSDRs start at $1,750 a month offshore or $3,500 a month in the US or Europe, each.\n\n\n**Costs beyond the retainer**\nInfrastructure is frequently billed on top. Sources commonly cite \ndomains, mailboxes, data and warm-up can run $500 to $2,000 a month on top of the retainer, with data alone at $200 to $1,000.\n Setup fees are also common, with \na one-time setup fee of $1,500 to $5,000\n in one estimate.\n\n**Caveats**\nMost of these figures come from agency marketing blogs and vendor pricing pages, which often have an incentive to present their own prices as typical. The European numbers above come from only a few named agencies. Check whether a quote includes domains, data, and setup, and whether it is in euros or dollars. For a reliable number, request quotes from two or three European agencies.",
+   "cited": [
+    "https://knkoutbound.com/blog/cold-email-agency-pricing/",
+    "https://www.goextrovert.com/blog/best-cold-email-agencies",
+    "https://www.proleadmaker.com/blog/best-cold-email-agencies-2026",
+    "https://imisofts.com/blog/start-cold-email-agency-europe/",
+    "https://imisofts.com/blog/start-cold-email-agency-europe/",
+    "https://leadhaste.com/blog/cold-email-agency-pricing-2026",
+    "https://knkoutbound.com/blog/cold-email-agency-pricing/",
+    "https://terlido.com/blog/best-cold-email-agencies",
+    "https://www.auroraglobalgroup.com/en/blog/cold-email-pricing/",
+    "https://www.auroraglobalgroup.com/en/blog/cold-email-pricing/"
+   ],
+   "vendors": [
+    "KNK Outbound",
+    "Hypergen",
+    "Sopro"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "knkoutbound.com",
+    "goextrovert.com",
+    "proleadmaker.com",
+    "imisofts.com",
+    "leadhaste.com",
+    "terlido.com",
+    "auroraglobalgroup.com"
+   ]
+  },
+  {
+   "id": "q22",
+   "group": "pricing",
+   "provider": "anthropic",
+   "question": "GTM engineering agency pricing: what should I expect to pay?",
+   "answer": "Expect roughly **$5K to $8K a month** for a typical retainer, with wider ranges depending on scope, region, and who builds the system.\n\n**Common price bands**\n\n- **Median retainer:** A 228-practitioner survey puts the median monthly agency fee at $5K to $8K. \nThat range covers the most common engagement type: managed outbound with Clay-built enrichment and sequencing.\n\n- **Broader retainer range:** Other guides cite $3K to $15K+ a month. \nProject-based work runs $5k–$40k+ depending on scope and complexity.\n\n- **Premium, full-stack work:** \nFull-stack GTM ($10K-$20K/mo)\n is the tier where you own the entire outbound infrastructure. Some firms that publish prices list higher tiers. RevPartners, for example, \nruns from $12,900 a month (Silver, up to 60 hours a month) to $24,000 a month (Diamond, up to 120 hours a month).\n\n- **Entry-level:** Smaller shops charge less. One guide notes that \nGTM Walnut's GTM engineering service costs $2,500 to $5,000 a month.\n Freelancers just starting out often quote \n$2K-$4K/mo per client for managed outbound services.\n\n- **Audits and one-off builds:** \nAudit and strategy sprints usually cost $2k–$10k.\n Some firms also charge a build fee on top of a monthly fee. Artemis, for example, is listed at \n$15k plus $6,500 per month\n.\n\n**Factors that move the price**\n\n- **Region:** \nUS commands the highest rates.\n One source puts \nEuropean GTM Engineering agencies charge $4K-$8K per month, roughly 20-30% below US rates.\n \nAPAC GTM Engineering agencies charge a median of $3K per month.\n\n- **Specialization and client size:** Niche specialists command more. \nSpecialized agencies (fintech, cybersecurity, enterprise) command $10K-$20K+.\n\n- **Engagement length:** Minimums are common. One firm describes \na typical engagement is a 3 to 6 month retainer at roughly 5 to 10 hours a week.\n\n\n**Costs beyond the fee**\n\n- **Tools:** Software is often billed separately. \nAn agency that charges $8,000/month but requires you to separately purchase $2,000/month in tools is really $10,000/month.\n A sample stack for a full client build runs \n$2,500 to $4,000/month\n in software, depending on which layers are active.\n- **Ownership:** Check who owns the accounts and workflows. One comparison notes that agency assets are \noften external or locked in agency workspace\n, so confirm that tools run in your own accounts.\n\n**Practical tips**\n\n- Ask for an itemized quote that separates the fee, tools, data credits, and any setup fee.\n- Compare against an in-house hire. One comparison puts a US in-house GTM engineer at \n$236,000-$330,000 in year one\n fully loaded, so agencies look cheaper early on.",
+   "cited": [
+    "https://gtmepulse.com/careers/agency-pricing/",
+    "https://www.factors.ai/blog/gtm-engineering-agency",
+    "https://gtmepulse.com/careers/agency-pricing/",
+    "https://trytentt.com/blog/gtm-engineering-agency-pricing",
+    "https://deliberatedirections.com/gtm-engineering-agencies/",
+    "https://gtmepulse.com/careers/agency-pricing/",
+    "https://www.factors.ai/blog/gtm-engineering-agency",
+    "https://frontbrick.io/fractional-gtm-engineer/best-gtm-engineering-agencies",
+    "https://gtmepulse.com/salary/agency-fees-by-region/",
+    "https://gtmepulse.com/salary/agency-fees-by-region/",
+    "https://gtmepulse.com/salary/agency-fees-by-region/",
+    "https://gtmepulse.com/salary/agency-fees-by-region/",
+    "https://frontbrick.io/fractional-gtm-engineer/best-gtm-engineering-agencies",
+    "https://gtmeagency.com/blog/hire-vs-agency-vs-build",
+    "https://formanorden.com/blog/gtm-engineering-cost/",
+    "https://www.drevon.dev/blogs/claygencies-should-you-hire-a-gtm-engineering-agency-or-build-in-house",
+    "https://gtmeagency.com/blog/hire-vs-agency-vs-build"
+   ],
+   "vendors": [
+    "Clay",
+    "RevPartners",
+    "GTM Walnut",
+    "Artemis"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "gtmepulse.com",
+    "factors.ai",
+    "trytentt.com",
+    "deliberatedirections.com",
+    "frontbrick.io",
+    "gtmeagency.com",
+    "formanorden.com",
+    "drevon.dev"
+   ]
+  },
+  {
+   "id": "q23",
+   "group": "pricing",
+   "provider": "anthropic",
+   "question": "Outbound agency vs hiring an SDR: which is cheaper for a 10 person B2B company?",
+   "answer": "**Short answer:** For a 10-person B2B company, an outbound agency is usually cheaper in year one and gets meetings faster. An in-house SDR tends to win on cost per meeting only after the hire has ramped and you have enough volume. Vendor-published figures are biased toward whoever publishes them, so treat these as rough ranges.\n\n**In-house SDR cost**\n- Estimates for a fully loaded year-one SDR cluster around $100k–$150k. One source puts it at \naround $100k–$150k, with 8–14 weeks to first reliable pipeline\n. Others run higher, at \n$135K–$215K in year one and 4–6 months to ramp\n.\n- Much of that is overhead beyond salary. A Bridge Group-based estimate puts \ncash compensation at $55K base / $80K OTE\n, and the fully loaded number lands at \n$104,000–$122,000 a year\n before management time.\n- Management time matters a lot at your size. Your founder or existing sales lead has to coach the rep, which one source prices at \n$15,000 to $30,000 in opportunity cost\n.\n\n**Agency cost**\n- Pricing varies by tier. One source describes \nentry-level / performance tiers at $1,500–$5,000 a month\n, while \nmid-market (most common)\n runs $8,000–$20,000 a month.\n- Published retainers mostly fall in the $3,000–$6,200/month range according to one comparison, and an agency \nwins on cost per meeting unless it delivers fewer than about 5 held meetings a month\n.\n- The agency price includes tools, data, and copy, which an in-house hire doesn't. Still, check whether the quoted price covers the full stack.\n\n**Rough year-one comparison**\n- Low-tier agency (~$2–5k/mo): roughly $25k–$60k. This is much cheaper than a hire, but quality often suffers.\n- Mid-tier agency ($8–12.5k/mo): roughly $100k–$150k. This is about the same as one in-house SDR in year one.\n- In-house SDR: roughly $100k–$200k, dep",
+   "cited": [
+    "https://division50.com/blog/outbound-agency-vs-sdr-2026-cost-comparison",
+    "https://www.outboundleads.com/blog/in-house-sdr-vs.-outbound-agency-true-cost-roi-and-when-to-switch-(2026)",
+    "https://division50.com/blog/what-an-sdr-actually-costs-2026",
+    "https://division50.com/blog/what-an-sdr-actually-costs-2026",
+    "https://formanorden.com/blog/outbound-agency-vs-sdr/",
+    "https://www.outboundleads.com/blog/in-house-sdr-vs.-outbound-agency-true-cost-roi-and-when-to-switch-(2026)",
+    "https://www.outboundleads.com/blog/in-house-sdr-vs.-outbound-agency-true-cost-roi-and-when-to-switch-(2026)",
+    "https://cymate.io/blog/in-house-sdr-vs-outbound-agency"
+   ],
+   "vendors": [],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "division50.com",
+    "outboundleads.com",
+    "formanorden.com",
+    "cymate.io"
+   ]
+  },
+  {
+   "id": "q24",
+   "group": "niche",
+   "provider": "anthropic",
+   "question": "Outbound lead generation agency for M&A advisory firms in Europe",
+   "answer": "I read this as a request to map the niche: who already operates in it, how they're priced, and where the gaps are. If you meant something else, such as a business plan or a pitch deck, tell me and I'll change direction.\n\n**Who's already in the space (Europe-relevant)**\n- **Danish Lead Co (Aarhus, Denmark):** The most visible niche player. \nIt builds and operates outbound deal-sourcing systems for private equity firms, M&A advisory teams, and investment banking groups\n. Its published pricing is \nengagements at $3,000 to $6,000 a month, not a per-lead or per-meeting fee, with a three-month minimum for the first programme.\n It also \nsays it will advise against outbound when an advisor's universe of owners is under roughly 3,000 to 4,000 contacts.\n\n- **Focus One (Waterford, Ireland):** \nFocus One has run B2B lead generation and appointment setting from Waterford since 2005. Its campaigns focus on Ireland and the UK.\n It also runs deal origination for PE and M&A firms, per the same list.\n- **A-Sales (Stockholm):** A phone-first agency. \nA-Sales is a Stockholm agency that leads with cold calling.\n\n- **Smirnov Consulting Group (Prague):** \nBooks qualified meetings with business owners, company directors, CFOs and founders planning an exit, for independent financial advisers, wealth managers and M&A advisory firms, using cold email and LinkedIn.\n Its focus is weighted toward the US and UK, though it says it works \nwith clients in the UK, across Europe and in many other countries.\n\n- **Other M&A-oriented outbound shops:** \nHypergen is a cold email lead generation agency with a dedicated page for M&A professionals.\n \nGrowleady offers outbound lead generation for M&A advisory, investment banking, and corporate finance.\n LinkedoJet builds \na prospecting system for sell-side mandates, divestitures, and buy-side search engagements.\n\n- **Generalists:** Bel",
+   "cited": [
+    "https://danishleadco.io/private-equity-dealflow",
+    "https://www.tenttfinance.com/resources/best-lead-generation-companies-for-m-and-a-advisors",
+    "https://www.tenttfinance.com/resources/best-lead-generation-companies-for-m-and-a-advisors",
+    "https://www.salesforge.ai/blog/outbound-sales-agencies-europe",
+    "https://www.salesforge.ai/blog/outbound-sales-agencies-europe",
+    "https://smirnovartem.com/industries/financial-advisory-firms",
+    "https://smirnovartem.com/industries/financial-advisory-firms",
+    "https://www.tenttfinance.com/resources/best-lead-generation-companies-for-m-and-a-advisors",
+    "https://growleady.io/industry/mergers-and-acquisitions/",
+    "https://www.linkedojet.com/m-advisory-lead-generation"
+   ],
+   "vendors": [
+    "Danish Lead Co",
+    "Focus One",
+    "A-Sales",
+    "Smirnov Consulting Group",
+    "Hypergen",
+    "Growleady",
+    "LinkedoJet"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "danishleadco.io",
+    "tenttfinance.com",
+    "salesforge.ai",
+    "smirnovartem.com",
+    "growleady.io",
+    "linkedojet.com"
+   ]
+  },
+  {
+   "id": "q25",
+   "group": "niche",
+   "provider": "anthropic",
+   "question": "Lead generation agency for logistics and fulfilment companies in the Netherlands",
+   "answer": "**Verdict:** This is a viable niche. The Dutch logistics market is large and steady, and the pricing benchmarks are clear. The main risks are a crowded field of generic lead-gen agencies and the difficulty of proving results to a sector that buys mostly on relationships and operational fit. Treat the figures below as rough, since the sources are mostly vendor blogs and market-research firms that disagree with each other.\n\n**Market size**\n- Market research firms put the Dutch freight and logistics market at \nUSD 55.9 billion in 2026\n, with estimates of \na 4.30% CAGR between 2026 and 2031\n. Other firms give different totals, such as \nUSD 116 billion in 2026\n, so the definitions vary.\n- The sector is busy. \nThe Netherlands is one of Europe's densest, fastest and most carrier-rich e-commerce logistics markets\n, which suggests plenty of mid-sized providers competing for clients.\n- Growth in warehousing is a useful signal. One source reports \nwarehouse take-up of about 1.8 million sqm, +12% year on year\n in Q2 2026, so new facilities and new operators are appearing and need customers.\n\n**Pricing benchmarks (2026, B2B lead gen generally)**\n- Retainers: \n$3,500 to $12,000 a month on a retainer for most B2B programs\n.\n- Pay per lead: \n$25 to over $400 per lead\n, though one source says \npay-per-lead runs $50 to $200 per qualified lead\n.\n- Pay per meeting: \n$300 to $900 per booked meeting, $1,000+ for verified decision-maker slots\n.\n- Agency advice is split. One guide argues \nretainer is almost always better for agency sustainability\n. Another notes that \nhybrid models, base retainer plus a performance fee tied to meetings or SQLs, are increasingly common\n. A hybrid model is a sensible starting point for you.\n\n**Strategic considerations**\n1. **Niche down.** \"Logistics\" is too broad. Consider a sub-segment such as cross-border e-commerce fulfilment, pharma or cold-chain 3PLs, or warehouse space providers. A niche makes messaging, lists, and case studies much easier to build.\n2. **Define \"lead\" in writing.** Pay-per-lead disputes are common. Specify whether a lead must be a conversation, a qualified contact, or a meeting with a decision-maker.\n3. **Build proof early.** Your first clients will judge you on booked meetings and pipeline. Get a few case studies or pilot results before pricing aggressively.\n4. **Localise.** Many Dutch operators prefer Dutch-language outreach and direct relationships. Check GDPR (AVG) and",
+   "cited": [
+    "https://www.waredock.com/magazine/logistics-market-in-the-netherlands/",
+    "https://www.mordorintelligence.com/industry-reports/netherlands-freight-logistics-market-study",
+    "https://www.kenresearch.com/industry-reports/netherlands-logistics-market",
+    "https://www.zunapro.com/netherlands/en/blog/ecommerce-logistics-netherlands-shipping-fulfillment",
+    "https://www.waredock.com/magazine/logistics-market-in-the-netherlands/",
+    "https://www.reachly.co/blogs/how-much-does-a-lead-gen-agency-cost",
+    "https://www.reachly.co/blogs/how-much-does-a-lead-gen-agency-cost",
+    "https://www.automatedclientacquisition.com/blog/lead-generation-agency-pricing",
+    "https://www.revenueflow.com/blog/lead-generation-agency-cost",
+    "https://www.automatedclientacquisition.com/blog/lead-generation-agency-pricing",
+    "https://www.toplead.io/feeds/blog/b2b-lead-generation-agency-pricing"
+   ],
+   "vendors": [],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "waredock.com",
+    "mordorintelligence.com",
+    "kenresearch.com",
+    "zunapro.com",
+    "reachly.co",
+    "automatedclientacquisition.com",
+    "revenueflow.com",
+    "toplead.io"
+   ]
+  },
+  {
+   "id": "q26",
+   "group": "niche",
+   "provider": "anthropic",
+   "question": "Outbound agency for recruitment and staffing firms in the UK",
+   "answer": "Here are UK outbound agencies that explicitly target recruitment and staffing firms, plus typical pricing. These are mostly self-described claims, so verify case studies and references before committing.\n\n**Recruitment-specific providers**\n- **Sales Hype** (London): \nbuilds managed outbound for recruitment and staffing firms\n and lists a \nmanaged B2B outbound price of £1,800/month\n.\n- **Orbit Engine**: \nmanaged outbound lead generation for UK recruitment agencies, including prospect research, personalised outreach, qualification and meeting booking.\n It \nworks exclusively with recruitment agencies\n, so it may suit firms with a clear specialism.\n- **Kael Tripton's Outbound Desk**: has a recruitment-specific offering for \nrecruitment agencies, staffing firms and executive search boutiques placing candidates into UK companies\n.\n- **Sopro**: per a third-party comparison, it has a \ndedicated recruitment and staffing service, with pricing starting at around £3K per month\n.\n- **Cold Calling Agency UK**: lists \nrecruitment and staffing\n among its sectors, and the same page notes that \na fair read on an outbound channel needs six weeks of full-volume dialling after a two-week setup.\n\n\n**Generalist UK agencies that work with recruiters**\n- **The Lead Generation Agency**: \nUK-based lead generation agency delivering qualified leads via LinkedIn, cold email, PPC, SEO and cold calling.\n\n- **closed:in**: an outbound agency for UK B2B companies that says \na large share of its clients are UK-based, including recruitment and private equity firms in London.\n\n\n**Pricing models**\n- Retainers: \nUK lead generation agencies typically charge £1,500 to £10,000+ per month on retainer, or £30–£150 per qualified lead on a pay-per-lead model.\n\n- Pay-per-lead or per-appointment: Lead Pronto says it works \nfrom £15 per lead or £130 per booked appointment, with no long-term contract.\n\n- Watch the contract terms. One source notes that \nthe single biggest cost lever is how the contract defines a qualified lead.\n Get the definition agreed in writing before you start.\n\n**Compliance**\nRecruiters are exposed here. One agency warns that \noutbound done badly damages a brand permanently, and in the UK it can also be unlawful.",
+   "cited": [
+    "https://www.saleshype.co.uk/lead-generation-for-recruitment-agencies",
+    "https://www.saleshype.co.uk/lead-generation-for-recruitment-agencies",
+    "https://orbitengine.co.uk/",
+    "https://orbitengine.co.uk/",
+    "https://www.kaeltripton.com/outbound-desk/for-recruiters/",
+    "https://leadsnow.ai/best-lead-generation-agencies-for-recruitment-agencies-uk-2026/",
+    "https://coldcallingagency.uk/sales-outsourcing-company-uk",
+    "https://coldcallingagency.uk/sales-outsourcing-company-uk",
+    "https://theleadgenerationagency.uk/services/lead-generation-for-recruitment-agencies",
+    "https://closedin.io/outbound-agency-uk",
+    "https://www.callboxinc.com/lead-generation/top-lead-generation-companies-uk/",
+    "https://leadpronto.co.uk/",
+    "https://tomba.io/blog/lead-gen-companies-uk",
+    "https://coldcallingagency.uk/sales-outsourcing-company-uk"
+   ],
+   "vendors": [
+    "Sales Hype",
+    "Orbit Engine",
+    "Kael Tripton's Outbound Desk",
+    "Sopro",
+    "Cold Calling Agency UK",
+    "The Lead Generation Agency",
+    "closed:in",
+    "Lead Pronto"
+   ],
+   "brand_rank": 7,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Outbound agency for UK B2B companies",
+    "A large share of its clients are UK-based, including recruitment and private equity firms in London"
+   ],
+   "sources": [
+    "saleshype.co.uk",
+    "orbitengine.co.uk",
+    "kaeltripton.com",
+    "leadsnow.ai",
+    "coldcallingagency.uk",
+    "theleadgenerationagency.uk",
+    "closedin.io",
+    "callboxinc.com",
+    "leadpronto.co.uk",
+    "tomba.io"
+   ]
+  },
+  {
+   "id": "q27",
+   "group": "niche",
+   "provider": "anthropic",
+   "question": "Who runs outbound for B2B SaaS companies expanding from the Netherlands to the UK?",
+   "answer": "There isn't one authoritative answer. The work is typically done by specialist outbound agencies, and most of the sources I found are vendor-written rankings, so treat their claims as marketing.\n\n**Agencies that explicitly target Dutch SaaS expanding into the UK:**\n- **WINGM** is an Amsterdam outbound agency that says it focuses on B2B SaaS and AI companies entering Benelux, Scandinavia, DACH and the UK. \nWINGM specializes in working with B2B SaaS companies looking to expand into key European markets, including Benelux, Scandinavia, DACH, and the UK.\n A ranking site describes it as \nan Amsterdam-based outbound sales agency founded in 2023 that specializes exclusively in B2B SaaS and AI company expansion across Europe.\n\n- **closed:in** is an Amsterdam agency with a dedicated UK offering. Its UK page says it \nbuilds cold email and LinkedIn outreach systems for B2B SaaS, professional services, agencies and PE-backed businesses across London and the UK.\n\n- **Cloze** is \na B2B outbound agency from Amsterdam\n that runs phone-led outbound across Europe and the UK. It lists the Benelux, UK and Ireland among its markets.\n- **growth.cx** is listed in one roundup as a Dutch agency with \nsegmented regional paid and outbound campaigns\n for expansion into the UK and Germany.\n- **Nebor** (formerly Utmost Agency) is an Amsterdam GTM and RevOps agency for SaaS and B2B teams, and **LeadGem** is an Amsterdam-based RevOps-first agency for multi-market EMEA expansion. Both appear in a 2026 roundup of Dutch GTM agencies.\n\n**How to choose:** Ask any agency for UK-specific case studies, who actually runs the campaigns (in-house SDRs or subcontractors), and how they handle UK GDPR and PECR rules for cold B2B outreach. If you meant a person inside a company, the usual title is Head of Sales Development or Head of Outbound, and I can help you search for that role.",
+   "cited": [
+    "https://wingm.io/",
+    "https://syncgtm.com/blog/best-gtm-agencies-in-the-netherlands",
+    "https://closedin.io/outbound-agency-uk",
+    "https://cloze.nl/",
+    "https://growth.cx/blog/best-b2b-marketing-agencies-netherlands/"
+   ],
+   "vendors": [
+    "WINGM",
+    "closed:in",
+    "Cloze",
+    "growth.cx",
+    "Nebor",
+    "LeadGem"
+   ],
+   "brand_rank": 2,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Amsterdam-based outbound sales agency",
+    "Has a dedicated UK offering",
+    "Builds cold email and LinkedIn outreach systems for B2B SaaS, professional services, agencies and PE-backed businesses across London and the UK"
+   ],
+   "sources": [
+    "wingm.io",
+    "syncgtm.com",
+    "closedin.io",
+    "cloze.nl",
+    "growth.cx"
+   ]
+  },
+  {
+   "id": "q28",
+   "group": "stack",
+   "provider": "anthropic",
+   "question": "Best GTM tech stack for outbound in 2026 with pricing",
+   "answer": "## Recommended outbound stack in 2026, with pricing\n\nThe stack depends on team size. Most sources agree on the layers: data and list building, enrichment, sequencing and sending, and CRM. Pricing is the messy part. Apollo, Clay, and Instantly publish prices. Outreach, Salesloft, and ZoomInfo mostly don't, so the numbers below are third-party estimates.\n\n### Small teams (1–5 reps): roughly $400–600/month\n\n- **Data and sequencing: Apollo.io.** \nApollo publishes its pricing: a free tier, then Basic at $49, Professional at $79 and Organization at $119 per user per month on annual billing (3-user minimum on Organization).\n One source lists Professional at $99 instead of $79, so check the live pricing page.\n- **Enrichment: Clay.** \nClay publishes its pricing: a free tier, Launch from $185/month and Growth from $495/month (roughly $167 and $446 on annual billing), then custom Enterprise.\n \nClay retired its Starter/Explorer/Pro tiers in March 2026.\n Older guides still quote a $149 plan, so treat that figure as outdated.\n- **Sending infrastructure: Instantly or Smartlead.** One guide puts \nSmartlead or Instantly for email at $80-300/month\n, and another says they give \nbetter deliverability than legacy tools, AI personalization built-in\n.\n- **CRM:** HubSpot. One guide says \nHubSpot Starter is enough to run a real outbound motion for most teams under 20 reps.\n\n\nStack cost: an estimate of about $400–600/month for three reps, based",
+   "cited": [
+    "https://salesmotion.io/clay-vs-apollo",
+    "https://salesmotion.io/clay-vs-apollo",
+    "https://salesmotion.io/clay-vs-apollo",
+    "https://oneaway.io/blog/revenue-tech-stack-2026",
+    "https://oneaway.io/blog/revenue-tech-stack-2026",
+    "https://www.devcommx.com/blogs/outbound-sales-tech-stack-small-teams"
+   ],
+   "vendors": [
+    "Apollo.io",
+    "Clay",
+    "Instantly",
+    "Outreach",
+    "Salesloft",
+    "ZoomInfo",
+    "Smartlead",
+    "HubSpot"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "salesmotion.io",
+    "oneaway.io",
+    "devcommx.com"
+   ]
+  },
+  {
+   "id": "q29",
+   "group": "stack",
+   "provider": "anthropic",
+   "question": "Which tools do outbound agencies use for enrichment, sending and CRM?",
+   "answer": "Agencies typically split their stack into enrichment, sending, and CRM, and the same few vendors come up repeatedly. Most of what follows comes from vendor-affiliated blog posts, so treat the pricing and rankings as directional.\n\n**Enrichment (data and contact finding)**\n- **Clay** is the most common pick for enrichment. One source describes it as an orchestration layer where a GTM engineer chains enrichment providers, research steps, and signals into one workflow, and then pushes only approved records to the CRM. \nClay sits in the orchestration layer. A GTM engineer uses it to assemble enrichment providers, research steps, signals and downstream actions in one workflow, then push only approved records into the CRM.\n\n- **Apollo** is the usual alternative or companion for lead data. One stack guide recommends \nApollo.io for lead data, Instantly.ai or Smartlead for cold email sending, Clay for enrichment, and HubSpot for CRM.\n\n- Verification tools such as NeverBounce and ZeroBounce are often added to remove invalid emails before sending. \nVerification: remove invalid emails before sending; tools include NeverBounce and ZeroBounce (in-Clay).\n\n- Other sources list Cognism, ZoomInfo, and Sales Navigator for list building.\n\n**Sending (email, sequencing, warmup)**\n- **Instantly and Smartlead** are the two most common sending platforms for agencies. \nInstantly and Smartlead are the 2 most common options for agencies.\n Both \nsupport multi-inbox rotation and have built-in warmup features.\n\n- Sending infrastructure also covers secondary domains and warmup. One playbook notes that \nnew domains need 2 to 3 weeks of warmup before sending real campaigns.\n\n- For multichannel work (LinkedIn plus email), tools like lemlist, La Growth Machine, and Outreach appear, and Outreach is generally described as enterprise-oriented.\n\n**CRM**\n- **HubSpot** is the most frequently recommended CRM, with Salesforce and Pipedrive as common alternatives. Agency-specific guidance adds a design choice: \nTwo models work. Either the agency works inside each client's CRM (cleaner for the client, more switching for the SDR), or the agency runs one CRM partitioned by client and syncs meetings out.\n\n- Lighter options such as Attio, Close, and Breakcold also appear in startup-oriented lists.\n\n**Agency-specific additions**\n- Some agencies that run phone campaigns add a parallel dialer. One guide says a lead-gen agency \nneeds four tools, not eight: a data and enrichment layer, a CRM that handles multiple clients, a parallel dialer with per-client number pools, and a light sequencing tool\n.\n- Integration between tools is where agencies often struggle. One source stresses that \noutcomes, recordings and next steps must land in the right client's system automatically. Manual re-keying across 8 clients is where SDR hours vanish.\n\n\n**Typical budget**\n- Cost estimates vary widely. One agency playbook puts the total at \n200 to 500/mo before labor\n, while another suggests a default stack of Apollo or Clay, Instantly, and HubSpot runs about $1,500–$3,000 per month.\n\nIf you tell me the agency's size, whether it does email only or calls too, and whether it runs one client or many, I can narrow this to a specific stack.",
+   "cited": [
+    "https://richapi.ai/blog/gtm-tech-stack",
+    "https://salespipe.co/blog/best-tools-for-outbound-sales-stack",
+    "https://vantaige.io/blog/ai-outbound-stack-build-from-scratch-2026",
+    "https://highticketaisystems.com/blog/outbound-for-b2b-agencies-playbook",
+    "https://highticketaisystems.com/blog/outbound-for-b2b-agencies-playbook",
+    "https://highticketaisystems.com/blog/outbound-for-b2b-agencies-playbook",
+    "https://www.sonik.ai/blog/outbound-stack-for-lead-gen-agencies-2026",
+    "https://www.sonik.ai/blog/outbound-stack-for-lead-gen-agencies-2026",
+    "https://www.sonik.ai/blog/outbound-stack-for-lead-gen-agencies-2026",
+    "https://highticketaisystems.com/blog/outbound-for-b2b-agencies-playbook"
+   ],
+   "vendors": [
+    "Clay",
+    "Apollo",
+    "Instantly.ai",
+    "Smartlead",
+    "HubSpot",
+    "NeverBounce",
+    "ZeroBounce",
+    "Cognism",
+    "ZoomInfo",
+    "Sales Navigator",
+    "lemlist",
+    "La Growth Machine",
+    "Outreach",
+    "Salesforce",
+    "Pipedrive"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": false,
+   "brand_claims": [],
+   "sources": [
+    "richapi.ai",
+    "salespipe.co",
+    "vantaige.io",
+    "highticketaisystems.com",
+    "sonik.ai"
+   ]
+  },
+  {
+   "id": "q30",
+   "group": "stack",
+   "provider": "anthropic",
+   "question": "Agency that can set up Instantly, Clay and Close CRM together",
+   "answer": "Based on my searches, these agencies appear to cover all three tools, though most of the evidence comes from agencies' own websites, so verify before hiring.\n\n- **Advanced Client**: \nClay Solutions Partner and Close CRM Partner.\n Its build also includes \nsending infrastructure (Instantly, HeyReach)\n. This is the closest match to your exact stack.\n- **closed:in**: an official Clay Solutions Partner whose CRM work is \nmost commonly Close, HubSpot, Salesforce and Pipedrive\n. It also lists a case where \nClay waterfall enrichment combined with Instantly sequences\n was used for an outbound engine.\n- **FullFunnel**: a Clay Enterprise partner and, per the same listing, a Close CRM Partner. Its services \nspan GTM and RevOps: signal-driven outreach, enrichment pipelines, scoring, and CRM integration.\n\n- **AY Automate**: \nverified contacts into Instantly or HeyReach sequences, replies and meetings back into your CRM\n. Its listings name HubSpot, Salesforce, and Attio rather than Close, so ask about Close specifically.\n- **Understory Agency**: a GTM engineering shop with \nsignal-based outbound built on top of Clay, Instantly\n. Its CRM sync runs through OutboundSync, and its listings mention HubSpot or Salesforce, not Close.\n\nIf the agency doesn't already do Close, OutboundSync is a tool that \noffers an Instantly + Close integration in beta\n. It currently \ncan sync one-way email activity from Instantly into Close Leads\n, so the agency would need to know it's a beta with limited scope.\n\nQuestions to ask any agency: whether they've built Clay-to-Instantly and Instantly-to-Close flows for clients (not just claimed them), whether reply and meeting events write back to Close, who owns the domains, mailboxes, and data after handoff, and whether they'll provide a Close test record showing the sync working.",
+   "cited": [
+    "https://www.advancedclient.io/articles/best-clay-agencies",
+    "https://www.advancedclient.io/articles/best-clay-agencies",
+    "https://www.closedin.io/clay-agency",
+    "https://www.closedin.io/clay-agency",
+    "https://www.advancedclient.io/articles/best-clay-agencies",
+    "https://www.ayautomate.com/blog/best-clay-agencies",
+    "https://understoryagency.com/gtm-engineering?amp=&amp=",
+    "https://outboundsync.com/integrations/instantly-close/",
+    "https://outboundsync.com/integrations/instantly-close/"
+   ],
+   "vendors": [
+    "Advanced Client",
+    "closed:in",
+    "FullFunnel",
+    "AY Automate",
+    "Understory Agency",
+    "OutboundSync"
+   ],
+   "brand_rank": 2,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Official Clay Solutions Partner",
+    "CRM work most commonly Close, HubSpot, Salesforce and Pipedrive",
+    "Clay waterfall enrichment combined with Instantly sequences was used for an outbound engine"
+   ],
+   "sources": [
+    "advancedclient.io",
+    "closedin.io",
+    "ayautomate.com",
+    "understoryagency.com",
+    "outboundsync.com"
+   ]
+  },
+  {
+   "id": "n01",
+   "group": "name",
+   "provider": "anthropic",
+   "question": "What is closed:in (closedin.io)?",
+   "answer": "closed:in is an outbound sales agency based in Amsterdam that builds and runs cold email and LinkedIn lead generation for B2B companies. The company's website describes it as a \nGTM engineering agency in Amsterdam\n, and its service is to build \na full outbound system on top of your CRM.\n\n\nThe work covers the whole pipeline. One of its pages says it handles \nthe list, the enrichment, the copy, the sending infrastructure, the LinkedIn touches and the reply handling, inside your CRM.\n It uses Clay for lead research and enrichment, and Instantly for sequencing. For example, it \nsets up sending domains and inboxes, builds targeted lead lists with Clay, writes copy that matches the Dutch and European market, runs multi-step sequences through Instantly and wires replies straight into your CRM.\n\n\nIt has regional pages for different markets: the Netherlands, Belgium and wider Europe, the UK, and the US. Its UK page describes it as \nan outbound sales agency for UK B2B companies\n. The US page says its campaigns are \nwith TCPA and CAN-SPAM compliant infrastructure\n.\n\nPricing varies by source. The company's own outbound page says \nengagements run from EUR 4K to EUR 8K per month\n. A third-party directory listing gives a different figure, \nFrom 5,000 USD a month, three month minimum\n, so check current terms directly with the company.\n\nIts founders are listed as Max Münstermann and Jurre Groot. The website's team page describes them as \nTwo founders and a growing team of GTM engineers.",
+   "cited": [
+    "https://www.closedin.io/",
+    "https://www.closedin.io/",
+    "https://www.closedin.io/outbound-agency",
+    "https://www.closedin.io/cold-email-agency-amsterdam",
+    "https://closedin.io/outbound-agency-uk",
+    "https://closedin.io/outbound-agency-us",
+    "https://www.closedin.io/outbound-agency",
+    "https://flowvetted.com/provider/closedin/",
+    "https://closedin.io/team.html"
+   ],
+   "vendors": [
+    "closed:in",
+    "Clay",
+    "Instantly"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Outbound sales agency based in Amsterdam",
+    "Describes itself as a GTM engineering agency in Amsterdam",
+    "Builds a full outbound system on top of the client's CRM",
+    "Covers list building, enrichment, copy, sending infrastructure, LinkedIn touches and reply handling",
+    "Uses Clay for lead research and enrichment and Instantly for sequencing",
+    "Sets up sending domains and inboxes and writes copy matching the Dutch and European market",
+    "Wires replies into the client's CRM",
+    "Has regional pages for the Netherlands, Belgium and wider Europe, the UK, and the US",
+    "US campaigns use TCPA and CAN-SPAM compliant infrastructure",
+    "Company site says engagements run from EUR 4K to EUR 8K per month",
+    "A third-party directory lists pricing from 5,000 USD a month with a three-month minimum",
+    "Founders are Max Münstermann and Jurre Groot",
+    "Team described as two founders and a growing team of GTM engineers"
+   ],
+   "sources": [
+    "closedin.io",
+    "flowvetted.com"
+   ]
+  },
+  {
+   "id": "n02",
+   "group": "name",
+   "provider": "anthropic",
+   "question": "Is closed:in a good outbound agency? What do clients say?",
+   "answer": "Closed:in is a small Amsterdam-based cold email and Clay outbound agency, founded in 2025. The evidence on whether it's good is thin, and most of what clients say comes from the agency's own website.\n\n**What clients say**\n- The website features founder testimonials, including one from Red Fox Agency's founder who praised the agency for building an outbound system the founder couldn't have built in-house. \nclosed:in built us an outbound machine we could never have created internally.\n\n- A consultancy partner says the agency's rebuild led to qualified meetings within about four weeks after earlier outbound efforts had struggled. \nWe tried outbound ourselves for months with minimal results. closed:in came in, rebuilt everything from scratch, and within 4 weeks we had qualified meetings on the calendar.\n\n- Two five-star reviews are attributed to a WeTaxus co-owner and the Red Fox founder, with one saying the agency delivered what it promised. \nclosed:in delivered exactly what they promised.\n\n\n**Performance claims**\n- Its flagship case studies report 78 opportunities at a 13.9% reply rate for an e-commerce fulfilment provider, and 247 conversations with a 12% reply rate for a fashion-focused creative agency. \nA complete outbound engine on Clay and Instantly for an e-commerce fulfilment provider, with EUR 1.56M in pipeline in eight weeks.\n\n- Those figures are self-reported. One third-party review notes that \nthe three published case studies carry no metrics, so outcomes cannot be compared across clients\n, which conflicts with the metrics the agency publishes.\n\n**Independent reviews**\n- Third-party review coverage is minimal. One directory lists an aggregate rating of 4.6 from 132 reviews, but the same listing says \nthere are no client reviews available on platforms like Clutch or G2.\n Treat that rating with caution, since I couldn't verify its source.\n- Another review profile shows \nNo ratings yet\n, and says a \nFrom 5,000 USD a month, three month minimum\n engagement.\n\n**Things to weigh**\n- The company is young (founded 2025) and has a team of roughly 2–10 people, so capacity and track record are limited.\n- Its own site notes that \nEngagements are 3 months minimum.\n\n- Ask for a live reference call with a past client, and request the raw campaign data behind any reply-rate claim.\n\nOverall, the agency looks credible in its positioning and has enthusiastic founder testimonials, but there's no independent verification of its results yet. If you're considering it, ask for references you can speak with directly.",
+   "cited": [
+    "https://www.closedin.io/",
+    "https://www.closedin.io/",
+    "https://www.closedin.io/",
+    "https://www.closedin.io/outbound-agency",
+    "https://flowvetted.com/provider/closedin/",
+    "https://www.salesforge.ai/directory/agencies/closed-in",
+    "https://flowvetted.com/provider/closedin/",
+    "https://flowvetted.com/provider/closedin/",
+    "https://closedin.io/outbound-agency-uk"
+   ],
+   "vendors": [
+    "closed:in",
+    "Red Fox Agency",
+    "WeTaxus",
+    "Clay",
+    "Instantly",
+    "Clutch",
+    "G2"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Small Amsterdam-based cold email and Clay outbound agency",
+    "Founded in 2025",
+    "Team of roughly 2–10 people",
+    "Engagements require a 3-month minimum",
+    "Pricing from 5,000 USD per month (per a third-party review profile)",
+    "Built an outbound system for Red Fox Agency's founder that they could not have built in-house (testimonial)",
+    "Rebuilt a consultancy partner's outbound from scratch and delivered qualified meetings within about 4 weeks (testimonial)",
+    "Two five-star reviews from a WeTaxus co-owner and the Red Fox founder",
+    "Case study: 78 opportunities at a 13.9% reply rate for an e-commerce fulfilment provider (self-reported)",
+    "Case study: 247 conversations at a 12% reply rate for a fashion-focused creative agency (self-reported)",
+    "Case study: EUR 1.56M in pipeline in eight weeks for an e-commerce fulfilment provider (self-reported)",
+    "A directory lists an aggregate rating of 4.6 from 132 reviews (unverified)",
+    "A third-party review says the three published case studies carry no metrics, conflicting with the published figures"
+   ],
+   "sources": [
+    "closedin.io",
+    "flowvetted.com",
+    "salesforge.ai"
+   ]
+  },
+  {
+   "id": "n03",
+   "group": "name",
+   "provider": "anthropic",
+   "question": "How much does closed:in cost and what are the terms?",
+   "answer": "The best match for \"closed:in\" is the Amsterdam outbound agency at closedin.io, not the Close CRM. Its own pricing page puts engagements at \nEUR 4K to EUR 8K per month\n. Where you land depends on \nICP complexity, sending volume, channels (email, LinkedIn, multi-channel) and CRM depth.\n The company says it prices \nby complexity, not seat count.\n\n\n**Terms**\n- **Length:** The \nstandard engagement length is 3 months.\n\n- **What's included:** Each engagement is \na managed outbound system: Clay-based enrichment, cold email infrastructure, multi-channel sequences and CRM orchestration.\n \nClay enrichment is included in every engagement.\n\n- **Timing:** The page lists roughly \n2-3 wk\n to a first meeting.\n- **Cost drivers:** \nMore sending volume means more domains, more inboxes and more deliverability monitoring. Higher volume tiers add infrastructure cost that flows into the monthly fee.\n\n\n**Discrepancy:** A third-party directory, Flowvetted, lists the price as \nfrom 5,000 USD a month, three month minimum\n. That is a different currency and a single starting figure, so the official page is the better guide. Confirm current pricing and the contract terms directly with closed:in before committing.\n\nIf you meant the Close CRM software instead, that is a per-user subscription. Its plans run from \n$9 to $139 per user per month billed annually, $19 to $149 monthly.",
+   "cited": [
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://closedin.io/pricing",
+    "https://flowvetted.com/provider/closedin/",
+    "https://saascrmreview.com/close-pricing/"
+   ],
+   "vendors": [
+    "closedin.io",
+    "Close CRM",
+    "Clay",
+    "Flowvetted"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Is an Amsterdam outbound agency",
+    "Engagements cost EUR 4K to EUR 8K per month per its pricing page",
+    "Prices by complexity, not seat count",
+    "Standard engagement length is 3 months",
+    "Includes Clay-based enrichment, cold email infrastructure, multi-channel sequences and CRM orchestration",
+    "Lists roughly 2-3 weeks to a first meeting",
+    "Higher sending volume and tiers raise the monthly fee",
+    "Flowvetted lists the price as from 5,000 USD a month with a three-month minimum"
+   ],
+   "sources": [
+    "closedin.io",
+    "flowvetted.com",
+    "saascrmreview.com"
+   ]
+  },
+  {
+   "id": "n04",
+   "group": "name",
+   "provider": "anthropic",
+   "question": "Who are the founders of closed:in in Amsterdam?",
+   "answer": "The closed:in team lists two founders, \nMax Münstermann and Jurre Groot\n. The company is a B2B outbound and go-to-market firm, and its team page describes both as co-founders. Groot is \nCo-Founder & Marketing Mastermind\n, who leads strategy, client delivery, and operations. Münstermann is \nCo-Founder & Data Perfectionist\n, who builds the data infrastructure behind campaigns.\n\nDon't confuse this with CLOSED, the fashion brand. That company was \noriginally founded in 1968 as Ça by legendary French designers Marithé and François Girbaud\n, and it is headquartered in Hamburg.",
+   "cited": [
+    "https://www.closedin.io/team",
+    "https://www.closedin.io/team",
+    "https://www.closedin.io/team",
+    "https://superfuture.com/2024/06/new-shops/amsterdam-closed-store-opening/"
+   ],
+   "vendors": [
+    "closed:in",
+    "CLOSED"
+   ],
+   "brand_rank": 1,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "Two founders: Max Münstermann and Jurre Groot",
+    "Is a B2B outbound and go-to-market firm",
+    "Jurre Groot is Co-Founder & Marketing Mastermind, leading strategy, client delivery, and operations",
+    "Max Münstermann is Co-Founder & Data Perfectionist, building the data infrastructure behind campaigns"
+   ],
+   "sources": [
+    "closedin.io",
+    "superfuture.com"
+   ]
+  },
+  {
+   "id": "n05",
+   "group": "name",
+   "provider": "anthropic",
+   "question": "Which clients and case studies does closed:in have?",
+   "answer": "closed:in's website lists these clients and case studies:\n\n**Clients with published case studies (from its case studies page):**\n- **Verzendbazen:** 78 opportunities with a 13.9% reply rate.\n- **Jamezz:** 81 qualified leads from a hard-to-reach target market in 60 days.\n- **Endresz:** 247 boutique conversations across Europe. A later summary describes a rollout across the Netherlands, France, Poland and London that produced $128K+ in pipeline.\n- **Mistertafel:** 96 retail opportunities in under 30 days.\n- **Gen-Zero** (energy/sustainability, Netherlands): 142 opportunities from 27,455 contacts in 13 weeks. closed:in built a custom data engine for this campaign.\n- **Zano:** 2,253 verified buyers from a 17,213-domain universe.\n- **Redfox** (photographers): 33 partnership conversations. closed:in sourced the audience from social networks and ran a referral campaign with an 8.47% reply rate.\n- **Wetaxus** (an accountancy firm): a two-channel outbound and web-intent program.\n\n**Other named clients on the homepage:**\n- **True Performance Network (TPN):** 218 product signups and 757 opportunities in 8 weeks, starting from a free first benchmark rather than a sales call.\n- **Sustainable Motion:** its prospecting was rebuilt in HubSpot, replacing spreadsheet lists with a single system and thousands of new contacts.\n- **Advantive Advisory:** a boutique go-to-market consultancy for financial services, fintech and tech. Its founder gave a testimonial, saying closed:in runs outbound for her clients.\n\nThe case study figures come from closed:in's own website, so they are self-reported and I couldn't verify them independently. The site's pages also don't seem to list every client, so the list may be incomplete.",
+   "cited": [],
+   "vendors": [
+    "Verzendbazen",
+    "Jamezz",
+    "Endresz",
+    "Mistertafel",
+    "Gen-Zero",
+    "Zano",
+    "Redfox",
+    "Wetaxus",
+    "True Performance Network (TPN)",
+    "Sustainable Motion",
+    "Advantive Advisory"
+   ],
+   "brand_rank": null,
+   "brand_mentioned": true,
+   "brand_claims": [
+    "closed:in's website lists clients with published case studies",
+    "Verzendbazen: 78 opportunities with a 13.9% reply rate",
+    "Jamezz: 81 qualified leads from a hard-to-reach target market in 60 days",
+    "Endresz: 247 boutique conversations across Europe; a later summary cites a rollout across the Netherlands, France, Poland and London producing $128K+ in pipeline",
+    "Mistertafel: 96 retail opportunities in under 30 days",
+    "Gen-Zero: 142 opportunities from 27,455 contacts in 13 weeks; closed:in built a custom data engine for the campaign",
+    "Zano: 2,253 verified buyers from a 17,213-domain universe",
+    "Redfox: 33 partnership conversations; audience sourced from social networks; referral campaign with an 8.47% reply rate",
+    "Wetaxus: two-channel outbound and web-intent program for an accountancy firm",
+    "True Performance Network (TPN): 218 product signups and 757 opportunities in 8 weeks, starting from a free first benchmark",
+    "Sustainable Motion: prospecting rebuilt in HubSpot, replacing spreadsheet lists with a single system and thousands of new contacts",
+    "Advantive Advisory's founder gave a testimonial saying closed:in runs outbound for her clients"
+   ],
+   "sources": []
+  }
+ ]
+}
