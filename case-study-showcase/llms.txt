@@ -102,6 +102,7 @@ closed:in operates a public resource vault at https://www.closedin.io/resources.
 ## Blog
 
 closed:in publishes tactical posts at https://www.closedin.io/blog. Each post breaks down something from a live client campaign. Posts include:
+- ["What does an outbound agency cost in 2026? Published prices from 17 agencies"](https://www.closedin.io/blog/outbound-agency-cost): Published monthly prices of 17 outbound and cold email agencies in Europe and the US, the four pricing models, and the cost of an in-house SDR in Germany and the UK (December 2026).
 - ["Best GTM engineering agencies in Europe (2026)"](https://www.closedin.io/blog/best-gtm-engineering-agencies-europe): Twelve GTM engineering and outbound agencies based in Europe compared by country, Clay partner tier, stack and published pricing (December 2026).
 - ["Apollo credits explained (2026): plans, what a credit buys and what a contact costs"](https://www.closedin.io/blog/apollo-credits-explained): Apollo moved to one shared credit pool. What each plan costs in November 2026, how many credits you get, what an email or mobile number costs in credits, and why unused credits are lost.
 - ["Instantly vs Smartlead pricing (2026): cost per email, limits and hidden costs"](https://www.closedin.io/blog/instantly-vs-smartlead-pricing): Instantly and Smartlead side by side in November 2026: plan prices, contact and email limits, cost per 1,000 emails, and the costs that are not on the pricing page.
