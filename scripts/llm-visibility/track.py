@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """LLM-visibility tracker (4-11-2026, after Xavier Caffrey's method). Asks the buyer questions in research/seo-geo/questions.json to
-ChatGPT (OpenAI), Claude (Anthropic) and Gemini (Google), each with web search on, then classifies every answer with a cheap model
+ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), Grok (xAI), Mistral and DeepSeek, each with web search on, then classifies every answer with a cheap model
 (Claude Haiku, no search): which agencies are named in order, where closed:in sits, which URLs are cited. Writes
 research/seo-geo/runs/<date>.json and rewrites research/seo-geo/report.md with the trend against the previous run.
 
-Keys: scripts/llm-visibility/.env (gitignored) with OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY; the company .env in the workspace (CLOSEDIN_ prefix) is read as fallback. A provider without a key is skipped.
+Keys: scripts/llm-visibility/.env (gitignored) with OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, XAI_API_KEY, MISTRAL_API_KEY, DEEPSEEK_API_KEY; the company .env (repos/company-admin/.env, CLOSEDIN_ prefix) is read as fallback. A provider without a key is skipped.
 Cost: estimated before any call and printed; the run stops when the estimate exceeds MAX_EUR_PER_RUN (default 3). Confirm the amount with Max first.
 
 Usage:
@@ -22,19 +22,22 @@ RUNS = SEO / "runs"
 QUESTIONS = SEO / "questions.json"
 REPORT = SEO / "report.md"
 
-# Prices in USD per 1M tokens (input, output) plus a per-call search surcharge, from the public price lists on 4-11-2026. Re-check monthly.
+# Prices in USD per 1M tokens (input, output) plus a per-answer search surcharge, from the public price lists on 13-12-2026. Re-check monthly.
 PRICES = {
-    "openai":    {"model": "gpt-5-mini",        "in": 0.25, "out": 2.00, "search": 0.010},
+    "openai":    {"model": "gpt-5.4-mini",      "in": 0.75, "out": 4.50, "search": 0.010},
     "anthropic": {"model": "claude-haiku-5-5",  "in": 1.00, "out": 5.00, "search": 0.010},
     "gemini":    {"model": "gemini-2.5-flash",  "in": 0.30, "out": 2.50, "search": 0.0},     # grounding is free up to 1,500 requests a day
+    "grok":      {"model": "grok-4.3",          "in": 1.25, "out": 2.50, "search": 0.015},   # $5 per 1k searches, about three per answer
+    "mistral":   {"model": "mistral-medium-latest", "in": 1.50, "out": 7.50, "search": 0.030},
+    "deepseek":  {"model": "deepseek-flash",    "in": 0.44, "out": 1.32, "search": 0.0},     # peak rate; server-side search is not billed since 18-11-2026
 }
 CLASSIFIER = {"model": "claude-haiku-5-5", "in": 1.00, "out": 5.00}
 EUR_PER_USD = 0.92
-EST_TOKENS = {"in": 2500, "out": 900}          # per answer, used only for the estimate before the run
+EST_TOKENS = {"in": 15000, "out": 900}         # per answer incl. the search results the model reads (run 2 measured about this), only for the estimate
 EST_CLS = {"in": 1400, "out": 250}
 
 
-WORKSPACE_ENV = pathlib.Path.home() / "ClosedIn-Main-Workspace" / "PROJECTS" / "Closed In" / ".env"   # company keys, CLOSEDIN_ prefix (API-REGISTRY.md)
+WORKSPACE_ENV = REPO.parent / "company-admin" / ".env"   # company keys, CLOSEDIN_ prefix (API-REGISTRY.md)
 
 
 def load_env():
@@ -58,11 +61,11 @@ def post(url, body, headers, timeout=120):
             raise RuntimeError(f"{url} -> {e.code}: {msg}")
 
 
-# ---- the three answer providers. Each returns (text, cited_urls, usage_in, usage_out)
-def ask_openai(q):
-    r = post("https://api.openai.com/v1/responses", {"model": PRICES["openai"]["model"], "tools": [{"type": "web_search"}], "input": q},
-             {"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"})
-    text, urls = [], []
+# ---- the answer providers. Each returns (text, cited_urls, usage_in, usage_out)
+def ask_openai(q, base="https://api.openai.com/v1", key="OPENAI_API_KEY", prov="openai"):
+    r = post(f"{base}/responses", {"model": PRICES[prov]["model"], "tools": [{"type": "web_search"}], "input": q},
+             {"Authorization": f"Bearer {os.environ[key]}"}, timeout=240)
+    text, urls = [], [c if isinstance(c, str) else c.get("url") for c in r.get("citations") or []]
     for item in r.get("output", []):
         for c in item.get("content", []) or []:
             if c.get("type") == "output_text":
@@ -70,7 +73,40 @@ def ask_openai(q):
                 for a in c.get("annotations", []) or []:
                     if a.get("url"): urls.append(a["url"])
     u = r.get("usage", {})
-    return "\n".join(text), urls, u.get("input_tokens", 0), u.get("output_tokens", 0)
+    return "\n".join(text), [x for x in dict.fromkeys(urls) if x], u.get("input_tokens", 0), u.get("output_tokens", 0)
+
+
+def ask_grok(q):     # xAI speaks the OpenAI Responses format
+    return ask_openai(q, base="https://api.x.ai/v1", key="XAI_API_KEY", prov="grok")
+
+
+def ask_mistral(q):
+    r = post("https://api.mistral.ai/v1/conversations", {"model": PRICES["mistral"]["model"], "inputs": q, "tools": [{"type": "web_search"}], "store": False},
+             {"Authorization": f"Bearer {os.environ['MISTRAL_API_KEY']}"}, timeout=240)
+    text, urls = [], []
+    for o in r.get("outputs", []):
+        if o.get("type") != "message.output": continue
+        c = o.get("content")
+        if isinstance(c, str): text.append(c); continue
+        for ch in c or []:
+            if ch.get("type") == "text": text.append(ch.get("text", ""))
+            elif ch.get("url"): urls.append(ch["url"])
+    u = r.get("usage", {})
+    return "".join(text), list(dict.fromkeys(urls)), u.get("prompt_tokens", 0), u.get("completion_tokens", 0)
+
+
+def ask_deepseek(q):     # Anthropic-style endpoint with DeepSeek's own server-side search tool
+    r = post("https://api.deepseek.com/anthropic/v1/messages", {"model": PRICES["deepseek"]["model"], "max_tokens": 1500, "thinking": {"type": "disabled"},
+             "tools": [{"type": "deepseek_web_search", "name": "deepseek_web_search"}], "messages": [{"role": "user", "content": q}]},
+             {"x-api-key": os.environ["DEEPSEEK_API_KEY"], "anthropic-version": "2023-06-01"}, timeout=240)
+    text, urls = [], []
+    for c in r.get("content", []):
+        if c.get("type") == "text":
+            text.append(c.get("text", ""))
+            for cit in c.get("citations", []) or []:
+                if cit.get("url"): urls.append(cit["url"])
+    u = r.get("usage", {})
+    return "".join(text), list(dict.fromkeys(urls)), u.get("input_tokens", 0), u.get("output_tokens", 0)
 
 
 def ask_anthropic(q, search=True):
@@ -98,7 +134,8 @@ def ask_gemini(q):
     return text, urls, u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0)
 
 
-PROVIDERS = {"openai": ("OPENAI_API_KEY", ask_openai), "anthropic": ("ANTHROPIC_API_KEY", ask_anthropic), "gemini": ("GEMINI_API_KEY", ask_gemini)}
+PROVIDERS = {"openai": ("OPENAI_API_KEY", ask_openai), "anthropic": ("ANTHROPIC_API_KEY", ask_anthropic), "gemini": ("GEMINI_API_KEY", ask_gemini),
+             "grok": ("XAI_API_KEY", ask_grok), "mistral": ("MISTRAL_API_KEY", ask_mistral), "deepseek": ("DEEPSEEK_API_KEY", ask_deepseek)}
 
 
 # ---- classification (Haiku, no search): vendors in order, closed:in rank, cited URLs
