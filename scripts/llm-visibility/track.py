@@ -57,7 +57,7 @@ def post(url, body, headers, timeout=120):
             with urllib.request.urlopen(req, timeout=timeout) as r: return json.load(r)
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors="replace")[:300]
-            if e.code in (429, 500, 502, 503) and attempt < 2: time.sleep(5 * (attempt + 1)); continue
+            if e.code in (429, 500, 502, 503) and attempt < 2: time.sleep((30 if e.code == 429 else 5) * (attempt + 1)); continue   # rate limits need a real pause (Mistral, run 3)
             raise RuntimeError(f"{url} -> {e.code}: {msg}")
 
 
@@ -82,7 +82,8 @@ def ask_grok(q):     # xAI speaks the OpenAI Responses format
 
 def ask_mistral(q):
     r = post("https://api.mistral.ai/v1/conversations", {"model": PRICES["mistral"]["model"], "inputs": q, "tools": [{"type": "web_search"}], "store": False},
-             {"Authorization": f"Bearer {os.environ['MISTRAL_API_KEY']}"}, timeout=240)
+             {"Authorization": f"Bearer {os.environ['MISTRAL_API_KEY']}"}, timeout=120)
+    time.sleep(8)   # stay under Mistral's web_search and token rate limits
     text, urls = [], []
     for o in r.get("outputs", []):
         if o.get("type") != "message.output": continue
